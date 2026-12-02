@@ -6,7 +6,7 @@ kubernetes_arch_map:
   arm64: arm64
   x86_64: amd64
 
-kubernetes_ver: v1.36.0
+kubernetes_ver: v1.37.3
 
 kubernetes_install_dir: /usr/local/bin
 kubernetes_escalate_privilege: true
@@ -3475,6 +3475,57 @@ kubernetes_checksums:
         # https://dl.k8s.io/v1.32.10/kubernetes-node-windows-amd64.tar.gz
         amd64: sha256:cca2aa70fd488bb47132a67ac8559f26a261ab2422859fb66a1bf9ba548ff90d
   # https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG-1.33.md
+  v1.33.0:
+    client:
+      darwin:
+        # https://dl.k8s.io/v1.33.0/kubernetes-client-darwin-amd64.tar.gz
+        amd64: sha256:316a490619bc9efa4733f0be4a14fbd26450abffb7c4ffb030ab4b1dc2063512
+        # https://dl.k8s.io/v1.33.0/kubernetes-client-darwin-arm64.tar.gz
+        arm64: sha256:0aa38caf1fe495c047e1a0cc5ae69a63066537aa2b42703f57e161e9b4126b46
+      linux:
+        # https://dl.k8s.io/v1.33.0/kubernetes-client-linux-386.tar.gz
+        386: sha256:3040d5ff91946cb103ac773fc3d260dfc9300a6e7b3fdc4710f216adc71b2736
+        # https://dl.k8s.io/v1.33.0/kubernetes-client-linux-amd64.tar.gz
+        amd64: sha256:b2409d3cdbcb9d18c342d8384c8c7cc418252062a89bc6a47400ca5411d98352
+        # https://dl.k8s.io/v1.33.0/kubernetes-client-linux-arm.tar.gz
+        arm: sha256:8c54259e1fc358092f0c1a12d05ca30c47cae209c8b15b9c874b1ebbea9168a9
+        # https://dl.k8s.io/v1.33.0/kubernetes-client-linux-arm64.tar.gz
+        arm64: sha256:81a685276bb1ced196113b2cc0bcc2dbb56dfbae4645dec8232715cfd5644dc0
+        # https://dl.k8s.io/v1.33.0/kubernetes-client-linux-ppc64le.tar.gz
+        ppc64le: sha256:7be9f16e9f6b285e2c3271b6429fb8cdd27385a1d6a281c4bec612e68fe9f385
+        # https://dl.k8s.io/v1.33.0/kubernetes-client-linux-s390x.tar.gz
+        s390x: sha256:24510323ce60a0dd000ee65ab076c383c5358a9b1d2b74b790ec35438f743145
+      windows:
+        # https://dl.k8s.io/v1.33.0/kubernetes-client-windows-386.tar.gz
+        386: sha256:38d46cb670e9a830985a834710fa32f1a8d4b92e563087bcd30d544aa5c13712
+        # https://dl.k8s.io/v1.33.0/kubernetes-client-windows-amd64.tar.gz
+        amd64: sha256:8b564f3b34e2e037fe1df56063fa009e0168299f049effe8e76739bb59ae3aac
+        # https://dl.k8s.io/v1.33.0/kubernetes-client-windows-arm64.tar.gz
+        arm64: sha256:940accad7eab8e04b335d672cbd4a17ad69967aced7fa4675e0d4e405c9d0882
+    server:
+      linux:
+        # https://dl.k8s.io/v1.33.0/kubernetes-server-linux-amd64.tar.gz
+        amd64: sha256:1ef6dd5300f955006a7fa168996a6cbd6e49ac2d7869e7867eb9623963e65fd7
+        # https://dl.k8s.io/v1.33.0/kubernetes-server-linux-arm64.tar.gz
+        arm64: sha256:42d29aa0c94f665a9fc61ac88bc813fc81a7247fd6ef53e2031955c8c9e41f68
+        # https://dl.k8s.io/v1.33.0/kubernetes-server-linux-ppc64le.tar.gz
+        ppc64le: sha256:37c12b57ca40901010589640a504351e9ddc4dbcc1b88be7d260dfe0fd68ff18
+        # https://dl.k8s.io/v1.33.0/kubernetes-server-linux-s390x.tar.gz
+        s390x: sha256:706e0cc77e7d6d6fec8cb1f3fdf902f79f3e86a6600842bbff36d1c56dbcbe72
+    node:
+      linux:
+        # https://dl.k8s.io/v1.33.0/kubernetes-node-linux-amd64.tar.gz
+        amd64: sha256:01e9dab08ef60e6804376d0a7ca3c68c15d40de54ba2c0f6bb515dcd6824445a
+        # https://dl.k8s.io/v1.33.0/kubernetes-node-linux-arm64.tar.gz
+        arm64: sha256:f256fb955f25d8fb5fe206b9946ba171377c7daba176f728014fd002133633a2
+        # https://dl.k8s.io/v1.33.0/kubernetes-node-linux-ppc64le.tar.gz
+        ppc64le: sha256:a318d7a2fa9bffd70a1731fc215c3ea9b742a1b08e0e1e0a08f6a9d765704779
+        # https://dl.k8s.io/v1.33.0/kubernetes-node-linux-s390x.tar.gz
+        s390x: sha256:9723336841467a08f7ba186df8e3d409432becdc844aabf5cc7adf72da1a8c9d
+      windows:
+        # https://dl.k8s.io/v1.33.0/kubernetes-node-windows-amd64.tar.gz
+        amd64: sha256:91da0be2b0e059f82ac1c05427d1892f3ae4c8515c9c2aa76f5323dfc8f60e7c
+  # https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG-1.33.md
   v1.33.1:
     client:
       darwin:
@@ -3780,6 +3831,363 @@ kubernetes_checksums:
       windows:
         # https://dl.k8s.io/v1.33.6/kubernetes-node-windows-amd64.tar.gz
         amd64: sha256:d0bc1e3c1222efc9288b9533bf78c6bb3acd94896fd12dd946e1dea83b7b1c59
+  # https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG-1.33.md
+  v1.33.7:
+    client:
+      darwin:
+        # https://dl.k8s.io/v1.33.7/kubernetes-client-darwin-amd64.tar.gz
+        amd64: sha256:971f21ff949f3c6555adcc754972e63c2d89057c94af6e96c931a02b5eecd173
+        # https://dl.k8s.io/v1.33.7/kubernetes-client-darwin-arm64.tar.gz
+        arm64: sha256:654b422b6b23f09bce1b3a3ab66bb780ab09f561d081ec757ac080f4d9550654
+      linux:
+        # https://dl.k8s.io/v1.33.7/kubernetes-client-linux-386.tar.gz
+        386: sha256:0f9e9702c762376e8f9a40c7616b5e56a1abbb05f47970f1e331a646ed6d4acc
+        # https://dl.k8s.io/v1.33.7/kubernetes-client-linux-amd64.tar.gz
+        amd64: sha256:f9be342c0978e78cba184ec81f67fbe8eb7a991534d2ccbbcaee3e02baefe315
+        # https://dl.k8s.io/v1.33.7/kubernetes-client-linux-arm.tar.gz
+        arm: sha256:dbc5609e68bc29bf4a37a2c771a8700c757f5e177f3ffb350e5a93c30be66595
+        # https://dl.k8s.io/v1.33.7/kubernetes-client-linux-arm64.tar.gz
+        arm64: sha256:289f060dd94bd900bffc4a19c50b6f89e3279153ef9e526a568e186b86dd63d6
+        # https://dl.k8s.io/v1.33.7/kubernetes-client-linux-ppc64le.tar.gz
+        ppc64le: sha256:fb95fef8746765cd3d6d87136359fa62c9c321e9f093e34589a0242c8f61980a
+        # https://dl.k8s.io/v1.33.7/kubernetes-client-linux-s390x.tar.gz
+        s390x: sha256:e4b5d7c9fa3f9cc6684c43e00e558e440bfe5306d8d3a0893848f1748df576b5
+      windows:
+        # https://dl.k8s.io/v1.33.7/kubernetes-client-windows-386.tar.gz
+        386: sha256:4ad53f7106eaf517fea9b3adb83bff165112de85eda22c4161765ef85a2b0dbb
+        # https://dl.k8s.io/v1.33.7/kubernetes-client-windows-amd64.tar.gz
+        amd64: sha256:61a241f452be478357c3236bd9f54aca624f3f7a59a582b55fd257c96135bf79
+        # https://dl.k8s.io/v1.33.7/kubernetes-client-windows-arm64.tar.gz
+        arm64: sha256:499fa2d1199263890d8f72b11bf7f34c2606c51dac6c91c8fb29e5977e22d091
+    server:
+      linux:
+        # https://dl.k8s.io/v1.33.7/kubernetes-server-linux-amd64.tar.gz
+        amd64: sha256:3f00494f43059a47dcc8e491eeec73b3c02b445b893ab713b68372a14df03770
+        # https://dl.k8s.io/v1.33.7/kubernetes-server-linux-arm64.tar.gz
+        arm64: sha256:afc6089684641592aa553d30fde8017287a13d0a0837db65611523f08a2ff890
+        # https://dl.k8s.io/v1.33.7/kubernetes-server-linux-ppc64le.tar.gz
+        ppc64le: sha256:cd41f60b303351355a1eda5cb023dc1687b1956c9717497f0c429e91f7ae609b
+        # https://dl.k8s.io/v1.33.7/kubernetes-server-linux-s390x.tar.gz
+        s390x: sha256:9551c4e194fbca3158a7c0eeb675852a8df24dde3b13db99f7057f908ae3e325
+    node:
+      linux:
+        # https://dl.k8s.io/v1.33.7/kubernetes-node-linux-amd64.tar.gz
+        amd64: sha256:d9c5c86b07fe5e5b9f392856de0e73fc6f7116df5a6ec34ad20c642f7210a629
+        # https://dl.k8s.io/v1.33.7/kubernetes-node-linux-arm64.tar.gz
+        arm64: sha256:df75a29f2f845850010c7e207f92073d014deb8c99fe8fa8ae35b5937a0e796f
+        # https://dl.k8s.io/v1.33.7/kubernetes-node-linux-ppc64le.tar.gz
+        ppc64le: sha256:a25478ee8ac1fc79abae1318f2b55f40834d9689994adf44df62eead16805fa3
+        # https://dl.k8s.io/v1.33.7/kubernetes-node-linux-s390x.tar.gz
+        s390x: sha256:837c56d52faf9ca6dc73b56601bc0cfca722c9c71ac2d429e842e00258d29b43
+      windows:
+        # https://dl.k8s.io/v1.33.7/kubernetes-node-windows-amd64.tar.gz
+        amd64: sha256:8c230bee8b200e8c8dc9b11ca40c539cf2a5f6972b8f9fefc502351ebb2cdfb5
+  # https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG-1.33.md
+  v1.33.8:
+    client:
+      darwin:
+        # https://dl.k8s.io/v1.33.8/kubernetes-client-darwin-amd64.tar.gz
+        amd64: sha256:4eb8b9b4c14dfe0d1a32231531bca7a6d270158e4e56137bccd9679f3fb7c1a1
+        # https://dl.k8s.io/v1.33.8/kubernetes-client-darwin-arm64.tar.gz
+        arm64: sha256:b43695beb01e028cc4918787bb2abf6a711ebad2256f0e34078551672dc06f9c
+      linux:
+        # https://dl.k8s.io/v1.33.8/kubernetes-client-linux-386.tar.gz
+        386: sha256:8aec6b933be5673aefa27a0cd40b5c995fbde3a976c4f6cfdb806f610bf235a1
+        # https://dl.k8s.io/v1.33.8/kubernetes-client-linux-amd64.tar.gz
+        amd64: sha256:7ac6f969218f12a648c691ddae5ed684e12bfa083c30c951883dcb1f203c584a
+        # https://dl.k8s.io/v1.33.8/kubernetes-client-linux-arm.tar.gz
+        arm: sha256:877d345de25b73420e7a3110f9d19cbb78d4c4501d0c6bcee9760f105fb4d234
+        # https://dl.k8s.io/v1.33.8/kubernetes-client-linux-arm64.tar.gz
+        arm64: sha256:ebda90c3b4b2b7af5ee92d58bce048034d97bd8a195615e915711e4a83db2460
+        # https://dl.k8s.io/v1.33.8/kubernetes-client-linux-ppc64le.tar.gz
+        ppc64le: sha256:6ecb097597a5c7b20630f848d5bb6ce35756f0508cff790489b6fcac0cc42849
+        # https://dl.k8s.io/v1.33.8/kubernetes-client-linux-s390x.tar.gz
+        s390x: sha256:4abd58637dfed31b00aabe061821eef40c4ebc8950bca297caba394102a9d0f4
+      windows:
+        # https://dl.k8s.io/v1.33.8/kubernetes-client-windows-386.tar.gz
+        386: sha256:944d1f1ba75942dd94f5f1e5f13fbea3b1446792ca0a97a2b4f346b87bacb00b
+        # https://dl.k8s.io/v1.33.8/kubernetes-client-windows-amd64.tar.gz
+        amd64: sha256:9de8f52dccd8e92235dfb44d3ce7f3d3b2e0cd9019ac6e3453e3da225a22bb1c
+        # https://dl.k8s.io/v1.33.8/kubernetes-client-windows-arm64.tar.gz
+        arm64: sha256:391335ad8a7479d02f1c1e7c03c311fb17d9f81a0a744ef4d309d151660069bd
+    server:
+      linux:
+        # https://dl.k8s.io/v1.33.8/kubernetes-server-linux-amd64.tar.gz
+        amd64: sha256:5bc3c858caaf95e735acffe627665a28cf5f91c6c56df3cc1cad12d9676000df
+        # https://dl.k8s.io/v1.33.8/kubernetes-server-linux-arm64.tar.gz
+        arm64: sha256:4560cfaf754d9e76e47d43a60cccc592ca2ecc3debe2b1e4cd309d4437791ab4
+        # https://dl.k8s.io/v1.33.8/kubernetes-server-linux-ppc64le.tar.gz
+        ppc64le: sha256:6ee410278c346f1e1f6b2932cad0f8963db4c84eff5b18a5c1918068ca4cc6fd
+        # https://dl.k8s.io/v1.33.8/kubernetes-server-linux-s390x.tar.gz
+        s390x: sha256:1ae23d6dca89e1b51fba4f920d2ec6be67b57afb9d9d3d85890cb1df11cd3731
+    node:
+      linux:
+        # https://dl.k8s.io/v1.33.8/kubernetes-node-linux-amd64.tar.gz
+        amd64: sha256:37b23ea6a7d57ac9e90f7e942bdf843eaf0b02c737353d437826e825e3940121
+        # https://dl.k8s.io/v1.33.8/kubernetes-node-linux-arm64.tar.gz
+        arm64: sha256:5850fd7e5911e2355307b9c506238a96bb0f78c229d9de4ead8f95b99f09c211
+        # https://dl.k8s.io/v1.33.8/kubernetes-node-linux-ppc64le.tar.gz
+        ppc64le: sha256:4db04198cf03e42405dc29856f5669d55bbcce70025c47339259c954b72226ef
+        # https://dl.k8s.io/v1.33.8/kubernetes-node-linux-s390x.tar.gz
+        s390x: sha256:286e220e789f1402e5eac6835a312c2f9cf04238bce253935f1ab774e5ef3261
+      windows:
+        # https://dl.k8s.io/v1.33.8/kubernetes-node-windows-amd64.tar.gz
+        amd64: sha256:42f95813607d3d03ba92e8dd9b33a1fbd18ce31ca642b5d5375ae06723c7731f
+  # https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG-1.33.md
+  v1.33.9:
+    client:
+      darwin:
+        # https://dl.k8s.io/v1.33.9/kubernetes-client-darwin-amd64.tar.gz
+        amd64: sha256:3e428d531783c4f06186b25c690245d0bdf4d57f16ca2634d1de82eb15f3a244
+        # https://dl.k8s.io/v1.33.9/kubernetes-client-darwin-arm64.tar.gz
+        arm64: sha256:4d3ab36394e9bf4ece5365320120f9e730d127f83cf7b5cfa64a2bf9bf7513f4
+      linux:
+        # https://dl.k8s.io/v1.33.9/kubernetes-client-linux-386.tar.gz
+        386: sha256:2abd54f2fcab772e40b241593cd5fe7b9c3c719521392f9825d573ed3341fa4c
+        # https://dl.k8s.io/v1.33.9/kubernetes-client-linux-amd64.tar.gz
+        amd64: sha256:73219cfcbef9ec22a6ef81d9a3204f8c1590ca92ef5487784b46549a583e13cc
+        # https://dl.k8s.io/v1.33.9/kubernetes-client-linux-arm.tar.gz
+        arm: sha256:441f148c4f288354eda89c37368bbaea48592e7217bb3a28302fb7d9798764e2
+        # https://dl.k8s.io/v1.33.9/kubernetes-client-linux-arm64.tar.gz
+        arm64: sha256:b17036015b3119fb693965d3451d1454b84942cb0d678b1979f3e84b6646edd8
+        # https://dl.k8s.io/v1.33.9/kubernetes-client-linux-ppc64le.tar.gz
+        ppc64le: sha256:b5318e16712f8924756c492a578af7fe395db8eac7b08ffb7b01ae93f0aff1e3
+        # https://dl.k8s.io/v1.33.9/kubernetes-client-linux-s390x.tar.gz
+        s390x: sha256:b482c7ad4c1cc5c21824614641313bbd799491a4202fb85b790ccf9b6961a780
+      windows:
+        # https://dl.k8s.io/v1.33.9/kubernetes-client-windows-386.tar.gz
+        386: sha256:fe8a86a0e83e69fb675b915376b7246c0c7b8a99d61660039f4e618ec49fa2b0
+        # https://dl.k8s.io/v1.33.9/kubernetes-client-windows-amd64.tar.gz
+        amd64: sha256:bc5268ecaea18df52596170d2d12c2ef7d7ad2adb416753972385ee181a40c45
+        # https://dl.k8s.io/v1.33.9/kubernetes-client-windows-arm64.tar.gz
+        arm64: sha256:3567aaff62a12a354f7b02d8ff9ac246346a96c69f96a9f3565fb9ab5a531333
+    server:
+      linux:
+        # https://dl.k8s.io/v1.33.9/kubernetes-server-linux-amd64.tar.gz
+        amd64: sha256:71d32b141c94954ab069c957385ec0c6a86be0710f6745848b0e0d095fe6c78c
+        # https://dl.k8s.io/v1.33.9/kubernetes-server-linux-arm64.tar.gz
+        arm64: sha256:21d7072bb0b2e3605ebab79094369db5b80bd111688ddf4e43fc0d8c16e7fc35
+        # https://dl.k8s.io/v1.33.9/kubernetes-server-linux-ppc64le.tar.gz
+        ppc64le: sha256:4786d3592b9826e5f800f3b19df64e6c339241163c3ca723a50e1a84acf0b4f2
+        # https://dl.k8s.io/v1.33.9/kubernetes-server-linux-s390x.tar.gz
+        s390x: sha256:79bba7c62e5810ef24a6951b9ea79d278bcaa3fa3f6aec8dda60fb679958854f
+    node:
+      linux:
+        # https://dl.k8s.io/v1.33.9/kubernetes-node-linux-amd64.tar.gz
+        amd64: sha256:fe4e373a7fe127a5df7bf2bfb2f162e61a11314e5f9694fb09b0ce1c1c4ea797
+        # https://dl.k8s.io/v1.33.9/kubernetes-node-linux-arm64.tar.gz
+        arm64: sha256:11f5e367a851e5ddd7bc622eadabb79e57234e044d62f63a6b8eba394176aea1
+        # https://dl.k8s.io/v1.33.9/kubernetes-node-linux-ppc64le.tar.gz
+        ppc64le: sha256:c31318989eccc571f9ca10dea60d373c99da200f9b8726bc3a4cb245043c3d4a
+        # https://dl.k8s.io/v1.33.9/kubernetes-node-linux-s390x.tar.gz
+        s390x: sha256:4a4e2fe3b0f7e19a869d27c4701a264022f9da9173e74d6614e0571bce8e7539
+      windows:
+        # https://dl.k8s.io/v1.33.9/kubernetes-node-windows-amd64.tar.gz
+        amd64: sha256:d2797646dc07b208cf4900606c97da4985bebabf128f5a1c5720c9e0ded48736
+  # https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG-1.33.md
+  v1.33.10:
+    client:
+      darwin:
+        # https://dl.k8s.io/v1.33.10/kubernetes-client-darwin-amd64.tar.gz
+        amd64: sha256:35f57fb2a4888e360a0bbfc77d8a5498df84ce10587248a4d8cb4732fc0901db
+        # https://dl.k8s.io/v1.33.10/kubernetes-client-darwin-arm64.tar.gz
+        arm64: sha256:ec42b274d3c4224376e89e4fffbc2dd36394c543f00119b35a67206c8f8c67e1
+      linux:
+        # https://dl.k8s.io/v1.33.10/kubernetes-client-linux-386.tar.gz
+        386: sha256:8a580c0b5e69c7da3cfa3fd3007500d8ed78c6bd921e39c0aae994675dd672d9
+        # https://dl.k8s.io/v1.33.10/kubernetes-client-linux-amd64.tar.gz
+        amd64: sha256:748fb8df360027a813648088060614f876dc31f5baea041d3b055c42254bb16f
+        # https://dl.k8s.io/v1.33.10/kubernetes-client-linux-arm.tar.gz
+        arm: sha256:5209aaa6d47015100e46442d4cbb48e75ec31f19442f39ab831e82124590fdf6
+        # https://dl.k8s.io/v1.33.10/kubernetes-client-linux-arm64.tar.gz
+        arm64: sha256:eec76dea1c33a3d306c9f0587dab368590774e33425d29bfd81630ee8f481e81
+        # https://dl.k8s.io/v1.33.10/kubernetes-client-linux-ppc64le.tar.gz
+        ppc64le: sha256:6e808af9a7ffba99b3f76da80fa12cf83f112c0f89f7518e5fd0689d587f403e
+        # https://dl.k8s.io/v1.33.10/kubernetes-client-linux-s390x.tar.gz
+        s390x: sha256:ba32b674573648e433c67856eea9ab968fb06bdbba03b8f7f12dc38d222ac1a6
+      windows:
+        # https://dl.k8s.io/v1.33.10/kubernetes-client-windows-386.tar.gz
+        386: sha256:66d318c663f0b71eb5d282ad6d4d54d47004c86ad234aacd9548dec52d87496f
+        # https://dl.k8s.io/v1.33.10/kubernetes-client-windows-amd64.tar.gz
+        amd64: sha256:2aadfa76198c7733a293e9eded7b828b631a9c7eae4bfb77a6d24e033ae808a5
+        # https://dl.k8s.io/v1.33.10/kubernetes-client-windows-arm64.tar.gz
+        arm64: sha256:7a2a6b8ed27098c5dc179caaab1a592f7ebb4775b041e1709d833b453c64eb14
+    server:
+      linux:
+        # https://dl.k8s.io/v1.33.10/kubernetes-server-linux-amd64.tar.gz
+        amd64: sha256:40bd0c62fffbb758f3e06d3715784de145173d468bfb05b6079f3bead1229243
+        # https://dl.k8s.io/v1.33.10/kubernetes-server-linux-arm64.tar.gz
+        arm64: sha256:0b5d80cb1714bf7bd975e7de9ce59e4e5bde60cb0ac8b57e63485b2136712a88
+        # https://dl.k8s.io/v1.33.10/kubernetes-server-linux-ppc64le.tar.gz
+        ppc64le: sha256:1de410e6eae98f91e82694ac168b484a9d87b3c4e78c7f0b4125d9cd1a86c9e4
+        # https://dl.k8s.io/v1.33.10/kubernetes-server-linux-s390x.tar.gz
+        s390x: sha256:aa7c06ad172d4e03e8b64a45b1a2f9660743c474a766e95f80859c951036cb30
+    node:
+      linux:
+        # https://dl.k8s.io/v1.33.10/kubernetes-node-linux-amd64.tar.gz
+        amd64: sha256:32d1956f95da10018475f4c3cbd23fbbdc0c8cd187e03436808a2531d6da6529
+        # https://dl.k8s.io/v1.33.10/kubernetes-node-linux-arm64.tar.gz
+        arm64: sha256:a69b54b81b11ba5d8898f2adad9d0af09be90fac754018d364a3c774148d80e8
+        # https://dl.k8s.io/v1.33.10/kubernetes-node-linux-ppc64le.tar.gz
+        ppc64le: sha256:92364090476c43000b03e3efc861e3e1532d88ee9b00464b117e5024e2d56183
+        # https://dl.k8s.io/v1.33.10/kubernetes-node-linux-s390x.tar.gz
+        s390x: sha256:c0e9cb3f2f3a4c9984384cc5d6c235d8bdacb5d455126981fedc78d5f2d01716
+      windows:
+        # https://dl.k8s.io/v1.33.10/kubernetes-node-windows-amd64.tar.gz
+        amd64: sha256:c7a4457fa209bf59cedf49f44f8dce09c0bd7fcca23d2d1c1b1c0367b886b7a5
+  # https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG-1.33.md
+  v1.33.11:
+    client:
+      darwin:
+        # https://dl.k8s.io/v1.33.11/kubernetes-client-darwin-amd64.tar.gz
+        amd64: sha256:86368af28ab75a9861574fd38a6f5e468e3f9b6618c30d356b5d2ad8046476d2
+        # https://dl.k8s.io/v1.33.11/kubernetes-client-darwin-arm64.tar.gz
+        arm64: sha256:8d40f92aff832e80852c1f0014e1623e1b085423440e33f587dd2a80559aad7d
+      linux:
+        # https://dl.k8s.io/v1.33.11/kubernetes-client-linux-386.tar.gz
+        386: sha256:c8464922d3d59c784183465dbb28183d14c72ea83b131417981472bf4faf0dc9
+        # https://dl.k8s.io/v1.33.11/kubernetes-client-linux-amd64.tar.gz
+        amd64: sha256:8ddc7e8c3f9cb7d7b5ff57124bd527ba6b88164f57d2b400b07c412e262444d9
+        # https://dl.k8s.io/v1.33.11/kubernetes-client-linux-arm.tar.gz
+        arm: sha256:ca17c901b1d7e69705713e7938142ca6e05ed803bcfd8f0b9c04f3499fc66efa
+        # https://dl.k8s.io/v1.33.11/kubernetes-client-linux-arm64.tar.gz
+        arm64: sha256:1296f619cbe2e56753178a301e7140fbffce3462fd0a33d33e8dec6dcb66163a
+        # https://dl.k8s.io/v1.33.11/kubernetes-client-linux-ppc64le.tar.gz
+        ppc64le: sha256:96a5abe676ac61c125e08432b043002daf3fa64545338b4ca6c11970c0a8f443
+        # https://dl.k8s.io/v1.33.11/kubernetes-client-linux-s390x.tar.gz
+        s390x: sha256:af5c7371a3208fdc8ee1ebae8dab906d2e8fbe34248380ad1134e1dae92271d3
+      windows:
+        # https://dl.k8s.io/v1.33.11/kubernetes-client-windows-386.tar.gz
+        386: sha256:a9cfbf634dfb30a003895970b2e6698ced4c89460665762da8a07ec48b63ffe9
+        # https://dl.k8s.io/v1.33.11/kubernetes-client-windows-amd64.tar.gz
+        amd64: sha256:04cdb43926cd6f15913e78f8814db061f970b81b12651f41e10b20dcde5ff688
+        # https://dl.k8s.io/v1.33.11/kubernetes-client-windows-arm64.tar.gz
+        arm64: sha256:5f3bc99fd3fa375d557eac07895e65979cfb571ed0c120d461d2d117cf975e95
+    server:
+      linux:
+        # https://dl.k8s.io/v1.33.11/kubernetes-server-linux-amd64.tar.gz
+        amd64: sha256:dd86e22aa630714bbc218752d6be6cf7323ac0e2ffb8599de9e144c1c43a30b4
+        # https://dl.k8s.io/v1.33.11/kubernetes-server-linux-arm64.tar.gz
+        arm64: sha256:89c92f044ceb88f9138aadd9da099fb0c319107ac29d30b3712d4071a4e6825f
+        # https://dl.k8s.io/v1.33.11/kubernetes-server-linux-ppc64le.tar.gz
+        ppc64le: sha256:454c82711afc9e5fb40731b0449a3698567ee8aca0d3a0cb8e2ad87d41621ae9
+        # https://dl.k8s.io/v1.33.11/kubernetes-server-linux-s390x.tar.gz
+        s390x: sha256:92f2fc58f26ba303c713f40429ed3482fbbb0f4f1801eda1fa688da0bc54913a
+    node:
+      linux:
+        # https://dl.k8s.io/v1.33.11/kubernetes-node-linux-amd64.tar.gz
+        amd64: sha256:46adc545f03a55d53f89e3e8dbd0a6924943be569d48d902ed2b4ae132c222c4
+        # https://dl.k8s.io/v1.33.11/kubernetes-node-linux-arm64.tar.gz
+        arm64: sha256:e46e26b763c1de1960b1ac8391b1b3f2f48deffcfda73f5c8ae486c5ea50421b
+        # https://dl.k8s.io/v1.33.11/kubernetes-node-linux-ppc64le.tar.gz
+        ppc64le: sha256:663cbfed2b06c3dc9d0d667a29a584976199aebafb9278a02ecff415d4066216
+        # https://dl.k8s.io/v1.33.11/kubernetes-node-linux-s390x.tar.gz
+        s390x: sha256:2d80c9d2fba88a6b07fbe5c5ebf1f339cdaff78b1428e18ea0703d46409c2c43
+      windows:
+        # https://dl.k8s.io/v1.33.11/kubernetes-node-windows-amd64.tar.gz
+        amd64: sha256:2b56dc86e2e2007f02b5c3e1c7ff88ad12b84aff3c6d8e4af26b0c004d8b9c79
+  # https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG-1.33.md
+  v1.33.12:
+    client:
+      darwin:
+        # https://dl.k8s.io/v1.33.12/kubernetes-client-darwin-amd64.tar.gz
+        amd64: sha256:8d231b64dc1280a73193a57d7ff624b41674c4b3b2653a9e61a03f8042484288
+        # https://dl.k8s.io/v1.33.12/kubernetes-client-darwin-arm64.tar.gz
+        arm64: sha256:bfad96ac9c67dfe50bb0feac205290548d796f81661ed0d659378f899c5f4b3e
+      linux:
+        # https://dl.k8s.io/v1.33.12/kubernetes-client-linux-386.tar.gz
+        386: sha256:9cecf56833b2065ab50c1841673c1ed9dcc0475b137a50ddb0516d36917f4edc
+        # https://dl.k8s.io/v1.33.12/kubernetes-client-linux-amd64.tar.gz
+        amd64: sha256:07f85aa04e522ab983b68d36f7fc3a3209242ce70cf712ebe7d4a8fef270b685
+        # https://dl.k8s.io/v1.33.12/kubernetes-client-linux-arm.tar.gz
+        arm: sha256:e158197223336ffd1297bfcb492352f9aec38cf5f48ddcf3184f544ea96c7fd3
+        # https://dl.k8s.io/v1.33.12/kubernetes-client-linux-arm64.tar.gz
+        arm64: sha256:25c76438e8454e2d1a31f8b52ce1893cf4a59ce0469bd5f609db03835f62e57b
+        # https://dl.k8s.io/v1.33.12/kubernetes-client-linux-ppc64le.tar.gz
+        ppc64le: sha256:7eff59ff8138619cd23983244184f711112d94c4c684a4cf04d0ae8675934498
+        # https://dl.k8s.io/v1.33.12/kubernetes-client-linux-s390x.tar.gz
+        s390x: sha256:22c32c98d64ba05b798d7ed7c949241676542ee2309caad128a6726521214eb8
+      windows:
+        # https://dl.k8s.io/v1.33.12/kubernetes-client-windows-386.tar.gz
+        386: sha256:81847d6efd4fd319c95d8ed744bdf7e6cf2b614d582d6e08c5d282fde51e19c1
+        # https://dl.k8s.io/v1.33.12/kubernetes-client-windows-amd64.tar.gz
+        amd64: sha256:81a05618e4647d2def3b837cb88def80e0675c98456a043a99db58eefcbc4fff
+        # https://dl.k8s.io/v1.33.12/kubernetes-client-windows-arm64.tar.gz
+        arm64: sha256:f3d2897e824b83a344cf7f3d80bc60521346d6fa18a84e2a165027b3245195e5
+    server:
+      linux:
+        # https://dl.k8s.io/v1.33.12/kubernetes-server-linux-amd64.tar.gz
+        amd64: sha256:98a2acfec35a1484cacb38c9417a598509c19bda7f603663821b6ad146ae4e0c
+        # https://dl.k8s.io/v1.33.12/kubernetes-server-linux-arm64.tar.gz
+        arm64: sha256:e4942572947d14b092534c6753a1b613566cf7bbe9ab9bc88bfa4306fb6c9145
+        # https://dl.k8s.io/v1.33.12/kubernetes-server-linux-ppc64le.tar.gz
+        ppc64le: sha256:a99c4942221f96e58b56f7d885da585dbb82cced09bab4d4611ee48324304b9f
+        # https://dl.k8s.io/v1.33.12/kubernetes-server-linux-s390x.tar.gz
+        s390x: sha256:0e865733202339351cc21004746c3455ebb41e4a77847f5c90a506cd347ac7ca
+    node:
+      linux:
+        # https://dl.k8s.io/v1.33.12/kubernetes-node-linux-amd64.tar.gz
+        amd64: sha256:10c7bcb1922b02376dc97fb6d6fd415a0a988cf9bdcf8e5bb28ed41c66668753
+        # https://dl.k8s.io/v1.33.12/kubernetes-node-linux-arm64.tar.gz
+        arm64: sha256:3cc8a391f5de954708f0572e3d75a92ccf2fcd6d33c139fe535f1f58f4f9b687
+        # https://dl.k8s.io/v1.33.12/kubernetes-node-linux-ppc64le.tar.gz
+        ppc64le: sha256:e1fce7bd6581e873bf353e6f2f642768f15d1439488db52dc98cb7d243944097
+        # https://dl.k8s.io/v1.33.12/kubernetes-node-linux-s390x.tar.gz
+        s390x: sha256:b3e24700919e86ee48e45d7cf9bbcf3848cd7654cb52e609c0d8169df661a66e
+      windows:
+        # https://dl.k8s.io/v1.33.12/kubernetes-node-windows-amd64.tar.gz
+        amd64: sha256:5c0024b292df5020ebba3d4d2fae611f51859ae20a1ee533350dc225dfdfc552
+  # https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG-1.33.md
+  v1.33.13:
+    client:
+      darwin:
+        # https://dl.k8s.io/v1.33.13/kubernetes-client-darwin-amd64.tar.gz
+        amd64: sha256:462ee43dd805a48f3cde3036b8cbab4fbb489503e17509bef219b9aaf175a2b4
+        # https://dl.k8s.io/v1.33.13/kubernetes-client-darwin-arm64.tar.gz
+        arm64: sha256:62200f00b63fdb34f173f91c57641bb8e6597e120b2f03e52162b21f6d8e35de
+      linux:
+        # https://dl.k8s.io/v1.33.13/kubernetes-client-linux-386.tar.gz
+        386: sha256:61ddc09753b18b5730929983382f0b864b86679d11e3994861986b29d76a9d45
+        # https://dl.k8s.io/v1.33.13/kubernetes-client-linux-amd64.tar.gz
+        amd64: sha256:bbd5d7628da56599b206bd58cac3f0bf694e8ec7dff44d49c7f4d92c2c45bf8c
+        # https://dl.k8s.io/v1.33.13/kubernetes-client-linux-arm.tar.gz
+        arm: sha256:7f41889bafa9470b2b9e8a1befc3eb70a760127784f2bd9010512b469770df09
+        # https://dl.k8s.io/v1.33.13/kubernetes-client-linux-arm64.tar.gz
+        arm64: sha256:edd32f895bb35c8c476a2646c1afcfb796b619d1c63bc8acda3b4fa4237ab901
+        # https://dl.k8s.io/v1.33.13/kubernetes-client-linux-ppc64le.tar.gz
+        ppc64le: sha256:bcc80e3e3e4812037804c8e3c758895396fe8f48f8a6d88a1b926942e6cba627
+        # https://dl.k8s.io/v1.33.13/kubernetes-client-linux-s390x.tar.gz
+        s390x: sha256:60e0ff3814cce447b36d4ec6e5bea9c37210cf9b7e8dd4115e27b8f15c23f0de
+      windows:
+        # https://dl.k8s.io/v1.33.13/kubernetes-client-windows-386.tar.gz
+        386: sha256:8d39f537de35ce86953e993923e4113114b576481419a5ae7564eaf30dcc1d36
+        # https://dl.k8s.io/v1.33.13/kubernetes-client-windows-amd64.tar.gz
+        amd64: sha256:86f64b7197b867b4e0257b08ddec02d81a7e387477bc3999c797978b7ec63ef7
+        # https://dl.k8s.io/v1.33.13/kubernetes-client-windows-arm64.tar.gz
+        arm64: sha256:1a8cfb0efc4db71cb29521096560efa2ae75822ebfc0fc24693f3e35a35ebbcd
+    server:
+      linux:
+        # https://dl.k8s.io/v1.33.13/kubernetes-server-linux-amd64.tar.gz
+        amd64: sha256:96eaf166949ffdf461fdef025c07bd145eaa6d771d027b61f87e8d4fc0842303
+        # https://dl.k8s.io/v1.33.13/kubernetes-server-linux-arm64.tar.gz
+        arm64: sha256:b97a4c078be3ba2269fff72e7bad8b84814d5be5651363cda5e3892ff18ef917
+        # https://dl.k8s.io/v1.33.13/kubernetes-server-linux-ppc64le.tar.gz
+        ppc64le: sha256:5dacadd4ce02b87a926acf118fc78f16de6836763ba226bd19245cdfdbee769a
+        # https://dl.k8s.io/v1.33.13/kubernetes-server-linux-s390x.tar.gz
+        s390x: sha256:3a71f0235056a03eb87a372a7ce1710c15086d6adc5393c2970be1180faf6a7c
+    node:
+      linux:
+        # https://dl.k8s.io/v1.33.13/kubernetes-node-linux-amd64.tar.gz
+        amd64: sha256:b2c0fac2252953b456f30f8c9563b5b34f57bc5cf35b4796ef2029ffdebdb6b3
+        # https://dl.k8s.io/v1.33.13/kubernetes-node-linux-arm64.tar.gz
+        arm64: sha256:18b29cee3b77403464742a0ca075f005833ee8d65dc2579c2ad963cac2d8cf52
+        # https://dl.k8s.io/v1.33.13/kubernetes-node-linux-ppc64le.tar.gz
+        ppc64le: sha256:0febbfa318c01b4fe46f3117a3cbb4cb984058cc1c82e9c3f21a954856c9d2cb
+        # https://dl.k8s.io/v1.33.13/kubernetes-node-linux-s390x.tar.gz
+        s390x: sha256:01e7573c5d2090d802b0b83a9e0c1bb5951b3bde2188df049a798e0b1573ef2d
+      windows:
+        # https://dl.k8s.io/v1.33.13/kubernetes-node-windows-amd64.tar.gz
+        amd64: sha256:286f8117b759aa109ae71c00198d62c8838b481fe1d54eeb7b12bb24f64e9c77
   # https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG-1.34.md
   v1.34.0:
     client:
@@ -4137,6 +4545,363 @@ kubernetes_checksums:
       windows:
         # https://dl.k8s.io/v1.34.6/kubernetes-node-windows-amd64.tar.gz
         amd64: sha256:769fde9af087c7ca3166c894491bf09491f22b75ee00c8ae892a3a4fa41889ce
+  # https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG-1.34.md
+  v1.34.7:
+    client:
+      darwin:
+        # https://dl.k8s.io/v1.34.7/kubernetes-client-darwin-amd64.tar.gz
+        amd64: sha256:7ac5f538c5208de78bd60d50d51cf9a660d5ea8392735c54f4609abba2e6994f
+        # https://dl.k8s.io/v1.34.7/kubernetes-client-darwin-arm64.tar.gz
+        arm64: sha256:5f41fa93e3ab256c2498bc6ada3c99c7b81e08d05ac4b84514d95d2f3b5af50c
+      linux:
+        # https://dl.k8s.io/v1.34.7/kubernetes-client-linux-386.tar.gz
+        386: sha256:1d1b67df6f60c3a28c71b024ca90e58cc9599d0268449d3c69fff1b72aedc511
+        # https://dl.k8s.io/v1.34.7/kubernetes-client-linux-amd64.tar.gz
+        amd64: sha256:81cab92e062735bcb8d95f47c8745fbfea7420fcfe46ed61735089641bec2607
+        # https://dl.k8s.io/v1.34.7/kubernetes-client-linux-arm.tar.gz
+        arm: sha256:40674a01650ae985794a3138e1c9b77a7ba550761e5bc0c0da89e79fb5b72964
+        # https://dl.k8s.io/v1.34.7/kubernetes-client-linux-arm64.tar.gz
+        arm64: sha256:5723f675bdf4b2673626ec7afca04ca2d842146ed05ae383a4654e883cc5e038
+        # https://dl.k8s.io/v1.34.7/kubernetes-client-linux-ppc64le.tar.gz
+        ppc64le: sha256:457c7fe0116b418d2e2fd8b9750ae11f86731196595fce5f22fc1b2d4a53206f
+        # https://dl.k8s.io/v1.34.7/kubernetes-client-linux-s390x.tar.gz
+        s390x: sha256:7f05c0714d8d3e6afea9a7babb7d4e5190a030983d6a43d50cf461e89dc34155
+      windows:
+        # https://dl.k8s.io/v1.34.7/kubernetes-client-windows-386.tar.gz
+        386: sha256:7c941784f931dd601dcbcefb0a713800271b32c7f21a3e5613da8b782e4e7fdc
+        # https://dl.k8s.io/v1.34.7/kubernetes-client-windows-amd64.tar.gz
+        amd64: sha256:9b7ee8649fa584680981b9a67a07100293daa4975bdef3776b27cc9f57d2f284
+        # https://dl.k8s.io/v1.34.7/kubernetes-client-windows-arm64.tar.gz
+        arm64: sha256:c4ba25b160e2cfe6d22be732cfd1a55b67008d0b3862efc3a101dd38cbb7fb7f
+    server:
+      linux:
+        # https://dl.k8s.io/v1.34.7/kubernetes-server-linux-amd64.tar.gz
+        amd64: sha256:49fec420e181ff74505df68e5792e4762147ece57007859ae59a9db6eb2ea414
+        # https://dl.k8s.io/v1.34.7/kubernetes-server-linux-arm64.tar.gz
+        arm64: sha256:d8f94a96fba827ae091673ef41ede97327d9ccc64d4f710f6017989c2f26b11b
+        # https://dl.k8s.io/v1.34.7/kubernetes-server-linux-ppc64le.tar.gz
+        ppc64le: sha256:82f0e9e995abfa5328baf96b56f86ad4ac3e97ee7a2a6ea9d709d08899c52350
+        # https://dl.k8s.io/v1.34.7/kubernetes-server-linux-s390x.tar.gz
+        s390x: sha256:6e58bcb46f21478bd4552b5f881783b18321af0d2cedfce456049ed783e44d78
+    node:
+      linux:
+        # https://dl.k8s.io/v1.34.7/kubernetes-node-linux-amd64.tar.gz
+        amd64: sha256:34695427dcc5dee57595c0cd51e82b1d0329147d5ffa049fc90e845807ab59e5
+        # https://dl.k8s.io/v1.34.7/kubernetes-node-linux-arm64.tar.gz
+        arm64: sha256:6d95450c8d3a56606b258185a73f15d9dfd8c6152812917f1305492729d136e7
+        # https://dl.k8s.io/v1.34.7/kubernetes-node-linux-ppc64le.tar.gz
+        ppc64le: sha256:c55a0cfce108280d7424e8b6a5f25f216dbb464d10747e4509a9d58278f37580
+        # https://dl.k8s.io/v1.34.7/kubernetes-node-linux-s390x.tar.gz
+        s390x: sha256:cd3fce01373e5ad0988099974cf8d90e6b07a3e72944c2499f6004f49f66fc10
+      windows:
+        # https://dl.k8s.io/v1.34.7/kubernetes-node-windows-amd64.tar.gz
+        amd64: sha256:0fc9e2e4e28dd2d3d9df6bb2cc9b138305ccf30fd7b4e90a5b17344e629c402d
+  # https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG-1.34.md
+  v1.34.8:
+    client:
+      darwin:
+        # https://dl.k8s.io/v1.34.8/kubernetes-client-darwin-amd64.tar.gz
+        amd64: sha256:73bdf965a067e939b7fef40716f3ddf5d4c93db229b8519d2e35e3c2ebeb07b8
+        # https://dl.k8s.io/v1.34.8/kubernetes-client-darwin-arm64.tar.gz
+        arm64: sha256:e0df858f4ee846a7539ebda70d4d88b625ce2d66f1ea6a348401637d88a5af09
+      linux:
+        # https://dl.k8s.io/v1.34.8/kubernetes-client-linux-386.tar.gz
+        386: sha256:2ea87fd81393157c48861ff36cfe58508439dc121d5445b3cf9bb80744dd65d2
+        # https://dl.k8s.io/v1.34.8/kubernetes-client-linux-amd64.tar.gz
+        amd64: sha256:394dbc3f2b029d7a5b1975ac95ecb7b4a5871011fb8a1f322cdba7ac5651a6ba
+        # https://dl.k8s.io/v1.34.8/kubernetes-client-linux-arm.tar.gz
+        arm: sha256:ae7aa964b0916444995a586fe5b3dbfe4b31612cc61efd1ca881a208756e09d3
+        # https://dl.k8s.io/v1.34.8/kubernetes-client-linux-arm64.tar.gz
+        arm64: sha256:abd35a5e31cbce13539003a65674d78de59197af88cd64717b4769926ee9e32c
+        # https://dl.k8s.io/v1.34.8/kubernetes-client-linux-ppc64le.tar.gz
+        ppc64le: sha256:5b48f59fe51e37406befef749630723cd21fb8d40ebe57ce76e3b7d656b7e363
+        # https://dl.k8s.io/v1.34.8/kubernetes-client-linux-s390x.tar.gz
+        s390x: sha256:8f7535aad5b4901e5a527517f42e673fb10ea751c1f27137dc2b467081bd614b
+      windows:
+        # https://dl.k8s.io/v1.34.8/kubernetes-client-windows-386.tar.gz
+        386: sha256:53385df49a7c893341e8cb365f57c757ff5c61359f87d9dec6d63b851686d5cb
+        # https://dl.k8s.io/v1.34.8/kubernetes-client-windows-amd64.tar.gz
+        amd64: sha256:bc9a3419aead35a387a1df14da4476d5ed2db24f436bf001df0d0a99f0dff036
+        # https://dl.k8s.io/v1.34.8/kubernetes-client-windows-arm64.tar.gz
+        arm64: sha256:57e6601214c8edbe872d706419e9ce6a14121c4cee663c2a74e9e9eb4f2307cd
+    server:
+      linux:
+        # https://dl.k8s.io/v1.34.8/kubernetes-server-linux-amd64.tar.gz
+        amd64: sha256:33d65617bd34049f696b30f1c69c8900dfb8695bf791db6464b98b9a3a282c0b
+        # https://dl.k8s.io/v1.34.8/kubernetes-server-linux-arm64.tar.gz
+        arm64: sha256:0df95db0b8e863087e7161c8b35da498adc6f4483f0a6bf2a9d822ae14926249
+        # https://dl.k8s.io/v1.34.8/kubernetes-server-linux-ppc64le.tar.gz
+        ppc64le: sha256:5c88dc37dbc3d49f2efffee4ea1889107000465709bb795991085a1f83831dc5
+        # https://dl.k8s.io/v1.34.8/kubernetes-server-linux-s390x.tar.gz
+        s390x: sha256:87f391414f51281d0ef5cfc2f6748280dc2852eb989c0e1827ffa70337548a65
+    node:
+      linux:
+        # https://dl.k8s.io/v1.34.8/kubernetes-node-linux-amd64.tar.gz
+        amd64: sha256:1e30e5eebbbe1a37880c0be891b5f2da95afd101122068eb289f337b7072446e
+        # https://dl.k8s.io/v1.34.8/kubernetes-node-linux-arm64.tar.gz
+        arm64: sha256:ab39be7fef2e93dd151826650c4cc5e60fb5d61944f2a5a2dd872defff12ffb0
+        # https://dl.k8s.io/v1.34.8/kubernetes-node-linux-ppc64le.tar.gz
+        ppc64le: sha256:846d8621118497e03cf8925418ce8d343b71dd8f7f322e1c5c552502056236e1
+        # https://dl.k8s.io/v1.34.8/kubernetes-node-linux-s390x.tar.gz
+        s390x: sha256:10cc3a561f3867e35069b31b37281746db2756aaafb94ecd9418c9941a49804b
+      windows:
+        # https://dl.k8s.io/v1.34.8/kubernetes-node-windows-amd64.tar.gz
+        amd64: sha256:1535913d81eb4a217342bfb665fe5426748306cffe53b1e48e7d097c7138fad1
+  # https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG-1.34.md
+  v1.34.9:
+    client:
+      darwin:
+        # https://dl.k8s.io/v1.34.9/kubernetes-client-darwin-amd64.tar.gz
+        amd64: sha256:2db8c1cf38181ff7bca336fdc07c13aad81c180a24403b9a1ace2193eb19a30b
+        # https://dl.k8s.io/v1.34.9/kubernetes-client-darwin-arm64.tar.gz
+        arm64: sha256:44caaa8fd023756e1e36d3c4c8ab7dc9a6f088eeff78588bed9e56d1f27c82bc
+      linux:
+        # https://dl.k8s.io/v1.34.9/kubernetes-client-linux-386.tar.gz
+        386: sha256:02aea0f328b24ffd7a37f87494a38dc929b946ad649b430e94b543c6974cddb0
+        # https://dl.k8s.io/v1.34.9/kubernetes-client-linux-amd64.tar.gz
+        amd64: sha256:192c6bacaa2f4edcd67e0ccf76a3b12874ac18bda66bf9130cc91051957506e1
+        # https://dl.k8s.io/v1.34.9/kubernetes-client-linux-arm.tar.gz
+        arm: sha256:9dcd5353423d4fbca75093a7c5cff08bb27b01e488e7fc0146e9f79c897a4fbf
+        # https://dl.k8s.io/v1.34.9/kubernetes-client-linux-arm64.tar.gz
+        arm64: sha256:c6fac47bf469df237803e786e4c035bec461333f95e365d7299b1a897744f7ae
+        # https://dl.k8s.io/v1.34.9/kubernetes-client-linux-ppc64le.tar.gz
+        ppc64le: sha256:d143233ba0433215745a8663c4a3704bb4563d58426fb8a3352766f928fb1d72
+        # https://dl.k8s.io/v1.34.9/kubernetes-client-linux-s390x.tar.gz
+        s390x: sha256:b042b6719fde7f6f75c0427f71761f280a54b1bd700bdd0bd5cbb82ffa1b39a1
+      windows:
+        # https://dl.k8s.io/v1.34.9/kubernetes-client-windows-386.tar.gz
+        386: sha256:525434249ad02d79f556a860b2052fffb631b5a2306da5cc979e33b47dce49bb
+        # https://dl.k8s.io/v1.34.9/kubernetes-client-windows-amd64.tar.gz
+        amd64: sha256:fc6ac4406ad1e3079ee4fee877db87ad86881deaf196802bc98e64ce389515eb
+        # https://dl.k8s.io/v1.34.9/kubernetes-client-windows-arm64.tar.gz
+        arm64: sha256:f2a7e9a3b55515dfa07984dd7e4598761b5e4a1b492c823a1354eecdc08e89a4
+    server:
+      linux:
+        # https://dl.k8s.io/v1.34.9/kubernetes-server-linux-amd64.tar.gz
+        amd64: sha256:b2dceb86cdaea3a66bc4917d9d0b27d80c697bf09f6d84869ee8d182a262eaa8
+        # https://dl.k8s.io/v1.34.9/kubernetes-server-linux-arm64.tar.gz
+        arm64: sha256:e4c90cea48208636ccd12923deea26ca8a47553c2919313e38d6dafa90f2f6b1
+        # https://dl.k8s.io/v1.34.9/kubernetes-server-linux-ppc64le.tar.gz
+        ppc64le: sha256:09e003ba7f6247b876fd216497a171ba99954d55bf6bb9c540b2013995df5536
+        # https://dl.k8s.io/v1.34.9/kubernetes-server-linux-s390x.tar.gz
+        s390x: sha256:d8f352383c1053acc1672e8e383b75659550e6cd4dfb6302fc7e909e1a5e05bb
+    node:
+      linux:
+        # https://dl.k8s.io/v1.34.9/kubernetes-node-linux-amd64.tar.gz
+        amd64: sha256:dac4afd7bfff526c7a6f6cdb8e059a08c488028f3d584fe0a965fa3c1a593287
+        # https://dl.k8s.io/v1.34.9/kubernetes-node-linux-arm64.tar.gz
+        arm64: sha256:4daa63448af4700fb4ee609d8b7acb7ac6c2e061fa959c2264227db8608e6700
+        # https://dl.k8s.io/v1.34.9/kubernetes-node-linux-ppc64le.tar.gz
+        ppc64le: sha256:f1063214eb6a75ac181dc423f357c6a795467c60bb4a8b5af42c1578f3fedbae
+        # https://dl.k8s.io/v1.34.9/kubernetes-node-linux-s390x.tar.gz
+        s390x: sha256:b264be5b14bc640c06e704d429a2fc7cc457f18acee0ee3dfe30b77d62e093b5
+      windows:
+        # https://dl.k8s.io/v1.34.9/kubernetes-node-windows-amd64.tar.gz
+        amd64: sha256:66061382f8c41b432270e31c4a73a2d3e6add093f87a8d4996e56b23a3393f3d
+  # https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG-1.34.md
+  v1.34.10:
+    client:
+      darwin:
+        # https://dl.k8s.io/v1.34.10/kubernetes-client-darwin-amd64.tar.gz
+        amd64: sha256:cabeb75586f98b41b8c14ff5e2ca1b314e34c0fb3d2378bdbaaab16c61d0d5a8
+        # https://dl.k8s.io/v1.34.10/kubernetes-client-darwin-arm64.tar.gz
+        arm64: sha256:ed44251e03dc5e18c835d74d7c0d40c7dc31856b79475122155ca68ea1c6bc03
+      linux:
+        # https://dl.k8s.io/v1.34.10/kubernetes-client-linux-386.tar.gz
+        386: sha256:ed821184d1135174c54057f1d1e394a671033abaf1dfec919fca6c2ffccd35e7
+        # https://dl.k8s.io/v1.34.10/kubernetes-client-linux-amd64.tar.gz
+        amd64: sha256:9d75136dd7360548bc679645940f4615d007b3939cac932dba360456e785a54a
+        # https://dl.k8s.io/v1.34.10/kubernetes-client-linux-arm.tar.gz
+        arm: sha256:d37c9522b09bc65ab6cb8481474db3ed2ab877a33d7f4aff99228aebe7064fd0
+        # https://dl.k8s.io/v1.34.10/kubernetes-client-linux-arm64.tar.gz
+        arm64: sha256:bc789e56376ced43a33337ecc804d3c0a237404e4691d0decb7cb5f3354c0f42
+        # https://dl.k8s.io/v1.34.10/kubernetes-client-linux-ppc64le.tar.gz
+        ppc64le: sha256:cc0bf48bf3da111599078ee17c15d98acb6aa1c850b5c278caaaa8866253ae9d
+        # https://dl.k8s.io/v1.34.10/kubernetes-client-linux-s390x.tar.gz
+        s390x: sha256:fdf1c50b346911d46cba31cc35ed8f6d42e273844a3535cc59bf19dfacf1877e
+      windows:
+        # https://dl.k8s.io/v1.34.10/kubernetes-client-windows-386.tar.gz
+        386: sha256:949d59d39fb4f167b8fd74e0ef0ce3619f9f16402f3b469b5b062cf446c13deb
+        # https://dl.k8s.io/v1.34.10/kubernetes-client-windows-amd64.tar.gz
+        amd64: sha256:02e40167bb3017b941a75b40e80534ea64c6bd08932c566542d79ae42c03fac0
+        # https://dl.k8s.io/v1.34.10/kubernetes-client-windows-arm64.tar.gz
+        arm64: sha256:49ce714fc2d3b484c35a81a7bb97e03b9f39d3c362e276643e0c022c7da17aaf
+    server:
+      linux:
+        # https://dl.k8s.io/v1.34.10/kubernetes-server-linux-amd64.tar.gz
+        amd64: sha256:be15fc6e9bd5428a5b5828524928f9c5fca1dd7910a9b6d8011676e820167f80
+        # https://dl.k8s.io/v1.34.10/kubernetes-server-linux-arm64.tar.gz
+        arm64: sha256:34010c8cefe5fcefee03e44f3930783dcdfaa02bd5907c039a803c3aaf7213b4
+        # https://dl.k8s.io/v1.34.10/kubernetes-server-linux-ppc64le.tar.gz
+        ppc64le: sha256:f41491b957aa777a3b3755aa7b541ea78b4544e4bf67348e0ee07f4de3c9a8fd
+        # https://dl.k8s.io/v1.34.10/kubernetes-server-linux-s390x.tar.gz
+        s390x: sha256:7431f7b51a3f73134057ae4f25b3795b0f16615451c9bfd14c2f9043f8401a74
+    node:
+      linux:
+        # https://dl.k8s.io/v1.34.10/kubernetes-node-linux-amd64.tar.gz
+        amd64: sha256:a5f8441e943383a6b613d745eafc0c1f85286f5bc714f8838adf606962953deb
+        # https://dl.k8s.io/v1.34.10/kubernetes-node-linux-arm64.tar.gz
+        arm64: sha256:dab44001318c16c4cb8830723fa0cf1268807f08810040ec0a39809c707ca019
+        # https://dl.k8s.io/v1.34.10/kubernetes-node-linux-ppc64le.tar.gz
+        ppc64le: sha256:e290a85c1e8d84fb27844ea03731c9d98989f575d9e1286ecd4720dde35581b2
+        # https://dl.k8s.io/v1.34.10/kubernetes-node-linux-s390x.tar.gz
+        s390x: sha256:11e1486e4197a361bfe231ef38df0e7a4d24975035038d047b7e3fba7bd04070
+      windows:
+        # https://dl.k8s.io/v1.34.10/kubernetes-node-windows-amd64.tar.gz
+        amd64: sha256:dc8e4cc85e4e2442406da22b08dbd252c36f5e4fbe43a5f6f174fb8db969fd6e
+  # https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG-1.34.md
+  v1.34.11:
+    client:
+      darwin:
+        # https://dl.k8s.io/v1.34.11/kubernetes-client-darwin-amd64.tar.gz
+        amd64: sha256:edfcd484a24563aa6be152424a64efdc03c724b6a65f4eff9e1842ca06acdb88
+        # https://dl.k8s.io/v1.34.11/kubernetes-client-darwin-arm64.tar.gz
+        arm64: sha256:495a5352ce392bd4e9e0d6847d69e52436c697f1f66e71687ee5e5cbdcbbd25f
+      linux:
+        # https://dl.k8s.io/v1.34.11/kubernetes-client-linux-386.tar.gz
+        386: sha256:2427918f4181ad77082560cffbff971baad40a9f98ea9354261041193b1c8ba2
+        # https://dl.k8s.io/v1.34.11/kubernetes-client-linux-amd64.tar.gz
+        amd64: sha256:a8247baf4e3136ef577c1e114c98d6ef11824b1dc7a80bd04d12f1008d974ae8
+        # https://dl.k8s.io/v1.34.11/kubernetes-client-linux-arm.tar.gz
+        arm: sha256:2e162c5d3d7070a573ee1c4fdc0cf994b62fa6c6bf50dd26ec8f22c15492f516
+        # https://dl.k8s.io/v1.34.11/kubernetes-client-linux-arm64.tar.gz
+        arm64: sha256:8bfe27e9f87bcc296b87a4b70aafd7d53105aad1c657447972c1eaac146cdae6
+        # https://dl.k8s.io/v1.34.11/kubernetes-client-linux-ppc64le.tar.gz
+        ppc64le: sha256:c7e635ac4f59815a4960b60b372c6be8957e6101bc5cd8eb21a0c148283334e1
+        # https://dl.k8s.io/v1.34.11/kubernetes-client-linux-s390x.tar.gz
+        s390x: sha256:3a7130e817ef68f83678963f73e719fc3ee7781722a2d582b538ceb0c7cde26e
+      windows:
+        # https://dl.k8s.io/v1.34.11/kubernetes-client-windows-386.tar.gz
+        386: sha256:1e921c2250376825788b1e2f12bd126b69072810da9c1713ce75a6ee4afa5dfd
+        # https://dl.k8s.io/v1.34.11/kubernetes-client-windows-amd64.tar.gz
+        amd64: sha256:1544ed2e0d869209bd66ed513b0088844f6d60f420fe71be39ba4136caa5e140
+        # https://dl.k8s.io/v1.34.11/kubernetes-client-windows-arm64.tar.gz
+        arm64: sha256:c7d9b8e5797fc7723a0b7e7121bc26c107d7336edb5fbc29905260bd26623577
+    server:
+      linux:
+        # https://dl.k8s.io/v1.34.11/kubernetes-server-linux-amd64.tar.gz
+        amd64: sha256:19cbc5ca4b1031cd6e2fd6892cf7fe858b2c9cf498567fe199ed72b4c2158f7b
+        # https://dl.k8s.io/v1.34.11/kubernetes-server-linux-arm64.tar.gz
+        arm64: sha256:86fadf936a22c24a2c5d26f2e3ae4d1fe26dbd961d33a7200720665be3b6e117
+        # https://dl.k8s.io/v1.34.11/kubernetes-server-linux-ppc64le.tar.gz
+        ppc64le: sha256:ee4d3f85bbc8369922cd67f57fa316ddb68757c98268ba4389952c17a96aa996
+        # https://dl.k8s.io/v1.34.11/kubernetes-server-linux-s390x.tar.gz
+        s390x: sha256:713af1c79e3393c6871f27a7a1da966bd66fd74b3dbcba5ffe0120a3f368f6f6
+    node:
+      linux:
+        # https://dl.k8s.io/v1.34.11/kubernetes-node-linux-amd64.tar.gz
+        amd64: sha256:e96130bd13be41a8a67e583f1226395ce4f2ccf379a3447c76bc511fb14c80e0
+        # https://dl.k8s.io/v1.34.11/kubernetes-node-linux-arm64.tar.gz
+        arm64: sha256:cd163141d4ce59f947a8cc0f4a9947eb5cd28ee814607a22896a10a4582c0e8b
+        # https://dl.k8s.io/v1.34.11/kubernetes-node-linux-ppc64le.tar.gz
+        ppc64le: sha256:970e5c2e28503db73bbbd06fc1b5bf1befcdf26c44fe9af7e0b43b6b865b3475
+        # https://dl.k8s.io/v1.34.11/kubernetes-node-linux-s390x.tar.gz
+        s390x: sha256:628dbc71665438f4a4b93d9f6b775ca4010bb6de3556f0885eef71c3c15e67cc
+      windows:
+        # https://dl.k8s.io/v1.34.11/kubernetes-node-windows-amd64.tar.gz
+        amd64: sha256:605eea21f80d521f548f7c22e57c133375587925942cedec7de93ca0e06a9947
+  # https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG-1.34.md
+  v1.34.12:
+    client:
+      darwin:
+        # https://dl.k8s.io/v1.34.12/kubernetes-client-darwin-amd64.tar.gz
+        amd64: sha256:ddc83c7b8df3af18628c881553c2cf3ce2a3222a68e55ddd964885ef13991ef0
+        # https://dl.k8s.io/v1.34.12/kubernetes-client-darwin-arm64.tar.gz
+        arm64: sha256:2104bd9bb608ba4a689ace3e4ed84bc89b2a2e8d1a13ca532ac5f1e856d33a8a
+      linux:
+        # https://dl.k8s.io/v1.34.12/kubernetes-client-linux-386.tar.gz
+        386: sha256:c968c2aef32f6ad06311e5a413bed1435c425dd7f536d7c9ffffb80169877cf2
+        # https://dl.k8s.io/v1.34.12/kubernetes-client-linux-amd64.tar.gz
+        amd64: sha256:6ce13aade56f803fe24bba27898d5f4d188b677d17a87c3942dc9c67e95a4810
+        # https://dl.k8s.io/v1.34.12/kubernetes-client-linux-arm.tar.gz
+        arm: sha256:bb591fcdd06a495a355bf1a6557c6e51f68d16c052c76769ab6f0bd422a97e61
+        # https://dl.k8s.io/v1.34.12/kubernetes-client-linux-arm64.tar.gz
+        arm64: sha256:241ff861692d5140bdcc6bc998be1e785a1543047519c1a1b496fb36f32f1bed
+        # https://dl.k8s.io/v1.34.12/kubernetes-client-linux-ppc64le.tar.gz
+        ppc64le: sha256:1bf2ba7c6b888e203174364eea8c6e0c85dbca1a9fb292e316bf7505d1be3380
+        # https://dl.k8s.io/v1.34.12/kubernetes-client-linux-s390x.tar.gz
+        s390x: sha256:085d3e3e23e5347dae9a7497f8637e8f74bb6bcfa2b3278942be515097d899bc
+      windows:
+        # https://dl.k8s.io/v1.34.12/kubernetes-client-windows-386.tar.gz
+        386: sha256:27bb2e2272661786f77ba2de9e2fcdaf0e1f7e99290851e66460602494385536
+        # https://dl.k8s.io/v1.34.12/kubernetes-client-windows-amd64.tar.gz
+        amd64: sha256:6d66ca007113aa49c54272f5f20000751ea399f2d4081fa938d77fb8cc525ba6
+        # https://dl.k8s.io/v1.34.12/kubernetes-client-windows-arm64.tar.gz
+        arm64: sha256:73fb476c179260534cbe49d6dfef554ab08f90b96c673c1f61a4c3db75909f9b
+    server:
+      linux:
+        # https://dl.k8s.io/v1.34.12/kubernetes-server-linux-amd64.tar.gz
+        amd64: sha256:9953f6780640217c6bef016992a76b0cc5c6103e1feb33b6ca7327cbccb86de5
+        # https://dl.k8s.io/v1.34.12/kubernetes-server-linux-arm64.tar.gz
+        arm64: sha256:33219eef0e4e9289eac24e986b3ddc3f871da846484e7a47d69790e13cf48478
+        # https://dl.k8s.io/v1.34.12/kubernetes-server-linux-ppc64le.tar.gz
+        ppc64le: sha256:c7774b0c5045d4198cb06e1298d4f9f6bfc4b881f26c6efd74cfe1d1106748e9
+        # https://dl.k8s.io/v1.34.12/kubernetes-server-linux-s390x.tar.gz
+        s390x: sha256:bb21303a86846f404d329e03a9adf6c180896f2f9cebee4c1c1b6ceb2d169a2d
+    node:
+      linux:
+        # https://dl.k8s.io/v1.34.12/kubernetes-node-linux-amd64.tar.gz
+        amd64: sha256:22db5cb24650db474420d826c8b43abdf20cb86e7c152f1969144b7d476b6c92
+        # https://dl.k8s.io/v1.34.12/kubernetes-node-linux-arm64.tar.gz
+        arm64: sha256:db1cac36344896aeadf2b10cb74c38fd414981fa1ffe1070bb0b5a0c0c4d8967
+        # https://dl.k8s.io/v1.34.12/kubernetes-node-linux-ppc64le.tar.gz
+        ppc64le: sha256:077ca64b236d1365364a4c689729ef0f105c772726511b81fe9ffec019fe1d7d
+        # https://dl.k8s.io/v1.34.12/kubernetes-node-linux-s390x.tar.gz
+        s390x: sha256:467e07c4c3a3f82a0cc302f7d0f60e0e301dbafaa2f5bd530da314712f27b4b3
+      windows:
+        # https://dl.k8s.io/v1.34.12/kubernetes-node-windows-amd64.tar.gz
+        amd64: sha256:0224885c5dd0ba6f55371c69612ef4b3e644dd40d05f527affb46b69c1129ce2
+  # https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG-1.34.md
+  v1.34.13:
+    client:
+      darwin:
+        # https://dl.k8s.io/v1.34.13/kubernetes-client-darwin-amd64.tar.gz
+        amd64: sha256:b60f77538c120dd8da0d3213ed5892ab8b4e68543e08052b9fb093b4f1bc0e7c
+        # https://dl.k8s.io/v1.34.13/kubernetes-client-darwin-arm64.tar.gz
+        arm64: sha256:849a797078f1a0e3fcf9e376af5849ef7acdee55e7c3873a356b093d58814f1f
+      linux:
+        # https://dl.k8s.io/v1.34.13/kubernetes-client-linux-386.tar.gz
+        386: sha256:68dd380fe82373f9af3a2998d04e183cc58539876b6910d0748b92c006f56938
+        # https://dl.k8s.io/v1.34.13/kubernetes-client-linux-amd64.tar.gz
+        amd64: sha256:ecf986111145619cb6af796a5f31b2c873ae5e32d2cc4a67a569862c9bc13167
+        # https://dl.k8s.io/v1.34.13/kubernetes-client-linux-arm.tar.gz
+        arm: sha256:1fb16b63fa429c1ee6683682ade045a603468c404830684cb678d08e7c41ceb6
+        # https://dl.k8s.io/v1.34.13/kubernetes-client-linux-arm64.tar.gz
+        arm64: sha256:833da2a8bf5935ff9d9935d14b8fce6db653ddbd4e161f2443d9e9ffbccd7d13
+        # https://dl.k8s.io/v1.34.13/kubernetes-client-linux-ppc64le.tar.gz
+        ppc64le: sha256:5328113c92421dc1a8092164ef336a1a9b48e2897d7c08781b5620598edcd942
+        # https://dl.k8s.io/v1.34.13/kubernetes-client-linux-s390x.tar.gz
+        s390x: sha256:860935c1186eaac8154a6bac31e98a6b2e5ca122b3f3aa763783c194c1f09409
+      windows:
+        # https://dl.k8s.io/v1.34.13/kubernetes-client-windows-386.tar.gz
+        386: sha256:7798b5c6585b05409ce1c62a70a82917fb822f70ac8c2e387be9ccc65ee0bf27
+        # https://dl.k8s.io/v1.34.13/kubernetes-client-windows-amd64.tar.gz
+        amd64: sha256:97f64f177cad7e3ecdf8ee06b4f952a357698d39a1d9efa53f1d2725b2d4cf95
+        # https://dl.k8s.io/v1.34.13/kubernetes-client-windows-arm64.tar.gz
+        arm64: sha256:cb30ee645f36cf6fa9f1e8b2b7936e146cff104c372a82ed7abc536844893d8d
+    server:
+      linux:
+        # https://dl.k8s.io/v1.34.13/kubernetes-server-linux-amd64.tar.gz
+        amd64: sha256:10f4235ad5e919b7fd46e1dbf2952218a4fc7c0c28c8b940ad074cfc43139aca
+        # https://dl.k8s.io/v1.34.13/kubernetes-server-linux-arm64.tar.gz
+        arm64: sha256:9e2541f0de6cdc06ee7f19da723750a0e8803cb06fe2a6374cd686e3bec4e9c2
+        # https://dl.k8s.io/v1.34.13/kubernetes-server-linux-ppc64le.tar.gz
+        ppc64le: sha256:971791560d2ada303799e6383de4cb7abbe3b6edbb90857919668f476681a583
+        # https://dl.k8s.io/v1.34.13/kubernetes-server-linux-s390x.tar.gz
+        s390x: sha256:ac81a8a897acef631ef71c3d6f115cfc083526c7799509cf0d2cc2e98fb06222
+    node:
+      linux:
+        # https://dl.k8s.io/v1.34.13/kubernetes-node-linux-amd64.tar.gz
+        amd64: sha256:ac375b89b6482d493c77c16ecae3026c545f8959047b78f50ef058dc4f60657e
+        # https://dl.k8s.io/v1.34.13/kubernetes-node-linux-arm64.tar.gz
+        arm64: sha256:96d71f3b67095af37c89a733038ca50ebd7184251473bac446cb9f56861d7cde
+        # https://dl.k8s.io/v1.34.13/kubernetes-node-linux-ppc64le.tar.gz
+        ppc64le: sha256:a2413a47d303c60b9847c539c4265bf98b159cdc6ee5354c4d9e4e65a4e7ffa6
+        # https://dl.k8s.io/v1.34.13/kubernetes-node-linux-s390x.tar.gz
+        s390x: sha256:95226c210d247d78401c6046f0802da6a38eaec278e4d152818afbdd04528c6e
+      windows:
+        # https://dl.k8s.io/v1.34.13/kubernetes-node-windows-amd64.tar.gz
+        amd64: sha256:a2a5e38f0b82f61cb9f1f4d4a5b47e5920c2709d8d88ff5fa43ab25e75723c52
   # https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG-1.35.md
   v1.35.0:
     client:
@@ -4341,6 +5106,414 @@ kubernetes_checksums:
       windows:
         # https://dl.k8s.io/v1.35.3/kubernetes-node-windows-amd64.tar.gz
         amd64: sha256:5e48aca3f78556fad1762ec0a1e8ef4798d4cbbae32c97ceb2f41fd21ee188e6
+  # https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG-1.35.md
+  v1.35.4:
+    client:
+      darwin:
+        # https://dl.k8s.io/v1.35.4/kubernetes-client-darwin-amd64.tar.gz
+        amd64: sha256:ee1b9f7ecaa42ad4c1cf403851fd968635cbd9f78338e95a91c6a649a2c4200d
+        # https://dl.k8s.io/v1.35.4/kubernetes-client-darwin-arm64.tar.gz
+        arm64: sha256:da893ffe7f510406609a8d4bd3f0d8664410baf2585962e8aaef525079fd46d1
+      linux:
+        # https://dl.k8s.io/v1.35.4/kubernetes-client-linux-386.tar.gz
+        386: sha256:17d23a5ae4de4067f2c220d2ee0b40b623266f17d4ccb97ca40584139a102aec
+        # https://dl.k8s.io/v1.35.4/kubernetes-client-linux-amd64.tar.gz
+        amd64: sha256:eff927a80dc474c27e7e272b8b18fd5348bef55b6911b0b6e200768508a908d5
+        # https://dl.k8s.io/v1.35.4/kubernetes-client-linux-arm.tar.gz
+        arm: sha256:cde4e6847225f9422b121d231217fd1b143b671b8374ce56a94a21d35ee5a371
+        # https://dl.k8s.io/v1.35.4/kubernetes-client-linux-arm64.tar.gz
+        arm64: sha256:28336cd24882a7b715ba8d87b2c7a9a258a6d4e4e8b0f6609ac427e38529d4c5
+        # https://dl.k8s.io/v1.35.4/kubernetes-client-linux-ppc64le.tar.gz
+        ppc64le: sha256:217d6e8e048b5be8d25fcec15b9f602217569e1710043b200b93b6192cf1bc67
+        # https://dl.k8s.io/v1.35.4/kubernetes-client-linux-s390x.tar.gz
+        s390x: sha256:992592119db2e35a52e5aca636febfea0ceb4b5e8f7fa78579598f5e6b1bdce9
+      windows:
+        # https://dl.k8s.io/v1.35.4/kubernetes-client-windows-386.tar.gz
+        386: sha256:9d12cdfe7f7a5219782c53bb75bbad39796af8f78d855c81d43ec9b2523df7dd
+        # https://dl.k8s.io/v1.35.4/kubernetes-client-windows-amd64.tar.gz
+        amd64: sha256:b7bb17b53fdc3ef61c3f0587a9646b99d017544279690bc6f382428f3d5e025f
+        # https://dl.k8s.io/v1.35.4/kubernetes-client-windows-arm64.tar.gz
+        arm64: sha256:d23bb808ffa77b6493a9d6faf15ca0863c39f0a0e6c76ecf36cffee5bd57ab1f
+    server:
+      linux:
+        # https://dl.k8s.io/v1.35.4/kubernetes-server-linux-amd64.tar.gz
+        amd64: sha256:e5a125b1309d206bbdd59828bed907366db376c1cc27f670c910cb09dfe8672d
+        # https://dl.k8s.io/v1.35.4/kubernetes-server-linux-arm64.tar.gz
+        arm64: sha256:4802c5b4f65e986a9fd1126e36816e1235ce93042d4c45eb7fac67b19907276b
+        # https://dl.k8s.io/v1.35.4/kubernetes-server-linux-ppc64le.tar.gz
+        ppc64le: sha256:e4595f96fd76bda4c95122e59cc38cf2fc199bae9351b67d571704109ec73404
+        # https://dl.k8s.io/v1.35.4/kubernetes-server-linux-s390x.tar.gz
+        s390x: sha256:5952fbfa78bd3548dddabe1e9cffa5b30df36bd876f9d80f2c0b76dc605dd525
+    node:
+      linux:
+        # https://dl.k8s.io/v1.35.4/kubernetes-node-linux-amd64.tar.gz
+        amd64: sha256:e69b14f0549c8b1f2d9d53f5231a37161647e5c366adfe2e37f9f55bc6d2090a
+        # https://dl.k8s.io/v1.35.4/kubernetes-node-linux-arm64.tar.gz
+        arm64: sha256:0288cd7a4c5de2dde25ddd53af96e555412d6e7ff56c14b4230482aff767ca21
+        # https://dl.k8s.io/v1.35.4/kubernetes-node-linux-ppc64le.tar.gz
+        ppc64le: sha256:ba581b27cf328c7009274d8c33b2891ee83f8cebaa2df3c72c8fd7ef5925ed0a
+        # https://dl.k8s.io/v1.35.4/kubernetes-node-linux-s390x.tar.gz
+        s390x: sha256:c25e4802b67f06c3c93fc47001779172772f909b2eb24a35f6606884d226ffbf
+      windows:
+        # https://dl.k8s.io/v1.35.4/kubernetes-node-windows-amd64.tar.gz
+        amd64: sha256:f5fa6033e1996b49e5188b00d343e656732c5108cabcedc4f768e28c9883ebd4
+  # https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG-1.35.md
+  v1.35.5:
+    client:
+      darwin:
+        # https://dl.k8s.io/v1.35.5/kubernetes-client-darwin-amd64.tar.gz
+        amd64: sha256:eb4a3ee5b7b1b5d5fdef5745dc83ba5409fc1dffa5ebfb7b92480d464c092744
+        # https://dl.k8s.io/v1.35.5/kubernetes-client-darwin-arm64.tar.gz
+        arm64: sha256:5197fae20c413f7c0be3ba96d1a114b6280bc8952b84ed00ec80781a1a160190
+      linux:
+        # https://dl.k8s.io/v1.35.5/kubernetes-client-linux-386.tar.gz
+        386: sha256:6369656fdf3c80580f99a06ce2db1ee7d42e06148937330dd964e585cad2f2af
+        # https://dl.k8s.io/v1.35.5/kubernetes-client-linux-amd64.tar.gz
+        amd64: sha256:9ec05b01acb6720e5a1bf026eb8ab20cac00dad81dfb0b580afc25491e892fbf
+        # https://dl.k8s.io/v1.35.5/kubernetes-client-linux-arm.tar.gz
+        arm: sha256:62a3c4e88f50b966124fc66617db6c505f03741597f754fb72397d2d5410516d
+        # https://dl.k8s.io/v1.35.5/kubernetes-client-linux-arm64.tar.gz
+        arm64: sha256:68661b1e043be6e708c51ae4b73afb3af875ec977900117cfe96008e3588f78b
+        # https://dl.k8s.io/v1.35.5/kubernetes-client-linux-ppc64le.tar.gz
+        ppc64le: sha256:2d2da99572bacc01a202e643e22f2b4a8c31bdc1e9a20f9614e67915f96824a4
+        # https://dl.k8s.io/v1.35.5/kubernetes-client-linux-s390x.tar.gz
+        s390x: sha256:5c70c1e5df280a2627e8ca295346125140669b7445cea952d34bf8ac2ba2f5f5
+      windows:
+        # https://dl.k8s.io/v1.35.5/kubernetes-client-windows-386.tar.gz
+        386: sha256:61b2d3e1219fb81dc3bdacf6bd70a8efbdbcd97e110edf908da8f5a4d7d82732
+        # https://dl.k8s.io/v1.35.5/kubernetes-client-windows-amd64.tar.gz
+        amd64: sha256:92ff67a87073a561aa3615da89ab5af5a8155e3c8916f30bf1f5849a72e24a64
+        # https://dl.k8s.io/v1.35.5/kubernetes-client-windows-arm64.tar.gz
+        arm64: sha256:cf3b2ead4ff2819354bf32da7600f2f72c9f09c4d66adf0051f42968094d7ae6
+    server:
+      linux:
+        # https://dl.k8s.io/v1.35.5/kubernetes-server-linux-amd64.tar.gz
+        amd64: sha256:283b84e77e88ba031bd84fbbd54851cb4ba640acebd857c6599e52219cb46e58
+        # https://dl.k8s.io/v1.35.5/kubernetes-server-linux-arm64.tar.gz
+        arm64: sha256:cf8b40757c40f117559d313b12468198741bfa3098c5a8ff824cef8626c14474
+        # https://dl.k8s.io/v1.35.5/kubernetes-server-linux-ppc64le.tar.gz
+        ppc64le: sha256:c61d4fae01435f8c3a529b86f0d6e4905f2bf06dd93db8b991ee7630d869f0e0
+        # https://dl.k8s.io/v1.35.5/kubernetes-server-linux-s390x.tar.gz
+        s390x: sha256:0bbbc7ac3f58db4cda3bd38bde2954c0e98831647b0e723eeb8a4c9808034dcd
+    node:
+      linux:
+        # https://dl.k8s.io/v1.35.5/kubernetes-node-linux-amd64.tar.gz
+        amd64: sha256:9f8cb78673e1c9cda1b044889385814a62bd3a781e6b9ecd8df366082918a998
+        # https://dl.k8s.io/v1.35.5/kubernetes-node-linux-arm64.tar.gz
+        arm64: sha256:f2d87e42d6034a1fa5d5cffe0bd5d183414c43a711220b130de0379e35c0b4a0
+        # https://dl.k8s.io/v1.35.5/kubernetes-node-linux-ppc64le.tar.gz
+        ppc64le: sha256:a62cf759791c4736629d204ebe2af4a1bee89db24e9abd509ae62bfb8e168c11
+        # https://dl.k8s.io/v1.35.5/kubernetes-node-linux-s390x.tar.gz
+        s390x: sha256:63e3e82f2cf55a307415d8027d66f32702f08d90e6b885fd39ee83098953fe18
+      windows:
+        # https://dl.k8s.io/v1.35.5/kubernetes-node-windows-amd64.tar.gz
+        amd64: sha256:7db3ad67be0b929e5ebe637450c0a3f5881ce67c1457ebd17f580cba818e1063
+  # https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG-1.35.md
+  v1.35.6:
+    client:
+      darwin:
+        # https://dl.k8s.io/v1.35.6/kubernetes-client-darwin-amd64.tar.gz
+        amd64: sha256:ff511d7b8034beae28eaaffd230c8bb2bb9db3fa0458921fbf385fcb334e1155
+        # https://dl.k8s.io/v1.35.6/kubernetes-client-darwin-arm64.tar.gz
+        arm64: sha256:17076f78c3a50644bdc378a4327375212d3abde4abed80d70ef689d5bf82d457
+      linux:
+        # https://dl.k8s.io/v1.35.6/kubernetes-client-linux-386.tar.gz
+        386: sha256:bd32674383c7c92887481ae5da3239d65110491fdf773502b0aa42fb8ce0bd0a
+        # https://dl.k8s.io/v1.35.6/kubernetes-client-linux-amd64.tar.gz
+        amd64: sha256:ab2b4e03d3bec09c322fd91c7362e696815feb8e1477643e192ea9d39bf1a1bd
+        # https://dl.k8s.io/v1.35.6/kubernetes-client-linux-arm.tar.gz
+        arm: sha256:66875cf7450652a5b5be13e98c49fbc276f8fa87b69e5816309cf0fa525a5a21
+        # https://dl.k8s.io/v1.35.6/kubernetes-client-linux-arm64.tar.gz
+        arm64: sha256:b450f57e535a967a6c57a23057215a457b89f2f3aaa5e7c40b9fab74b7ee3943
+        # https://dl.k8s.io/v1.35.6/kubernetes-client-linux-ppc64le.tar.gz
+        ppc64le: sha256:9e5ab388f20e15e38724e5e06f6d29c168b61045ba27c533f2c17b22bd283d70
+        # https://dl.k8s.io/v1.35.6/kubernetes-client-linux-s390x.tar.gz
+        s390x: sha256:c132b4da5e0c2912ad7dbd220151bc174860a9ff7cd58f4ce2f21258d75a3f06
+      windows:
+        # https://dl.k8s.io/v1.35.6/kubernetes-client-windows-386.tar.gz
+        386: sha256:f40eb41e9d177e49de147dc93b8572eae31746597c8ee491aab7bbde7c1d8973
+        # https://dl.k8s.io/v1.35.6/kubernetes-client-windows-amd64.tar.gz
+        amd64: sha256:f9443de7a3f160230215efa5e7e103dca5d3e147c248c1beb1d6cd0a96b894c0
+        # https://dl.k8s.io/v1.35.6/kubernetes-client-windows-arm64.tar.gz
+        arm64: sha256:a917f01eac491391c566b1693cb4dd0283a5364979167db7b91dd97ff83b3d40
+    server:
+      linux:
+        # https://dl.k8s.io/v1.35.6/kubernetes-server-linux-amd64.tar.gz
+        amd64: sha256:74b543d63e33561c789b5872b91297b24098e182cb6ef80eed067f0a6b7049ce
+        # https://dl.k8s.io/v1.35.6/kubernetes-server-linux-arm64.tar.gz
+        arm64: sha256:fcce5e8233476a2918f10235618dc7b70bd82008b112987bc57716583807a106
+        # https://dl.k8s.io/v1.35.6/kubernetes-server-linux-ppc64le.tar.gz
+        ppc64le: sha256:94666db31aa6a05e7945c19470f328b168bd2899c74a7109fe2f923f877a6ddf
+        # https://dl.k8s.io/v1.35.6/kubernetes-server-linux-s390x.tar.gz
+        s390x: sha256:248b84cc29e31eec4ee8e309274846dedeaffedf80523766540e2c066fcfd842
+    node:
+      linux:
+        # https://dl.k8s.io/v1.35.6/kubernetes-node-linux-amd64.tar.gz
+        amd64: sha256:8b645b785cbab199073509c9be7b8f46aa6e4e1c926f5c11c9cef6b9e61ee21d
+        # https://dl.k8s.io/v1.35.6/kubernetes-node-linux-arm64.tar.gz
+        arm64: sha256:88013bfe4189b5099ad7ee4fb25dd37fc120fae7bb8993c38f1049fbfe508b46
+        # https://dl.k8s.io/v1.35.6/kubernetes-node-linux-ppc64le.tar.gz
+        ppc64le: sha256:70e1626c51f81239720374f9bdf432d12f59f99884c18b5221f97a0786f2c214
+        # https://dl.k8s.io/v1.35.6/kubernetes-node-linux-s390x.tar.gz
+        s390x: sha256:e43eb421b28694135ddabbb996305ee294725b4b14c4b9956bf1a2ed4618ed01
+      windows:
+        # https://dl.k8s.io/v1.35.6/kubernetes-node-windows-amd64.tar.gz
+        amd64: sha256:01866f72bc37de626b36a7e2624f5177dbb21fc4295d98f73a69e63cdd9fd56a
+  # https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG-1.35.md
+  v1.35.7:
+    client:
+      darwin:
+        # https://dl.k8s.io/v1.35.7/kubernetes-client-darwin-amd64.tar.gz
+        amd64: sha256:13fda80f33a583fceaf39d062a00bd4454c2984d9f4e6047049750f1e0c7af59
+        # https://dl.k8s.io/v1.35.7/kubernetes-client-darwin-arm64.tar.gz
+        arm64: sha256:8d4607871698e06851312b9dd7321bf3467298c2287df321abb2f00f9335f3a3
+      linux:
+        # https://dl.k8s.io/v1.35.7/kubernetes-client-linux-386.tar.gz
+        386: sha256:c53e61f8dabff57900b05c603bf62db160d4f8a5aafe9bfd0fd915856a7a353f
+        # https://dl.k8s.io/v1.35.7/kubernetes-client-linux-amd64.tar.gz
+        amd64: sha256:20582e831526fe7e061e5d918a3cc9d43faa60577450940959b7749ec3cb8dcf
+        # https://dl.k8s.io/v1.35.7/kubernetes-client-linux-arm.tar.gz
+        arm: sha256:89f6c48f3f127eb2ff36d9e8715e02e4d1fed1ec459489d91df4efaca0d650e6
+        # https://dl.k8s.io/v1.35.7/kubernetes-client-linux-arm64.tar.gz
+        arm64: sha256:d2736943a1c6f2a913bf03a33e84f9cc7990f273ef61c3d64e128d7192837998
+        # https://dl.k8s.io/v1.35.7/kubernetes-client-linux-ppc64le.tar.gz
+        ppc64le: sha256:cd393a1cba096cc6f5eeed8167b2f6f4b8f25231d863be6589121ba2124055d5
+        # https://dl.k8s.io/v1.35.7/kubernetes-client-linux-s390x.tar.gz
+        s390x: sha256:152123047c4751167517c2b11e981fc07c43cf312ac9a44fbc30d3d74456e237
+      windows:
+        # https://dl.k8s.io/v1.35.7/kubernetes-client-windows-386.tar.gz
+        386: sha256:530ae4f0047df0596a81fbeec6863245fc38980ebf763898e4162d957e2d1361
+        # https://dl.k8s.io/v1.35.7/kubernetes-client-windows-amd64.tar.gz
+        amd64: sha256:ee5bff003fe990f4b0cf6c881d1d8f45284681756f571a13f0d2a6c1ab3f8c6a
+        # https://dl.k8s.io/v1.35.7/kubernetes-client-windows-arm64.tar.gz
+        arm64: sha256:9a91a5c2e8e8fa4d96c780765d2daf378d26a7771b72b6a05dbd5ee37994bb90
+    server:
+      linux:
+        # https://dl.k8s.io/v1.35.7/kubernetes-server-linux-amd64.tar.gz
+        amd64: sha256:9df8ebace074f645824325748e645cb80487b481f45bf28bafffa156097c5fc9
+        # https://dl.k8s.io/v1.35.7/kubernetes-server-linux-arm64.tar.gz
+        arm64: sha256:f55ee6dbb1158b91983c5d77951a69583ff7feffdcc135172559e7806cfc6637
+        # https://dl.k8s.io/v1.35.7/kubernetes-server-linux-ppc64le.tar.gz
+        ppc64le: sha256:e5d694f65254932597436141fe949a755a948a72409a7d2c75d7408a7978b32b
+        # https://dl.k8s.io/v1.35.7/kubernetes-server-linux-s390x.tar.gz
+        s390x: sha256:928922702028b5e1137fb7ef76e6fcdb6dd8c45706e659c7d9ccdb4e9b3d59a6
+    node:
+      linux:
+        # https://dl.k8s.io/v1.35.7/kubernetes-node-linux-amd64.tar.gz
+        amd64: sha256:a713d4573b0daec957d2ea2d9d85cfe19f6103bc20f9d0a293e9d6bd43b92c0a
+        # https://dl.k8s.io/v1.35.7/kubernetes-node-linux-arm64.tar.gz
+        arm64: sha256:2905a6f57b0be7bc1a0697e376a347c72780e29290c6d11cdec897729aa1119b
+        # https://dl.k8s.io/v1.35.7/kubernetes-node-linux-ppc64le.tar.gz
+        ppc64le: sha256:e30bd96b24da2279c34f12ec3dd2926cf72189b1a1ec24bf73190b8b9692024c
+        # https://dl.k8s.io/v1.35.7/kubernetes-node-linux-s390x.tar.gz
+        s390x: sha256:4bc51aadec51bb596c67ced3b2aa0696314415d7ad33c2b3c610240ffc53d353
+      windows:
+        # https://dl.k8s.io/v1.35.7/kubernetes-node-windows-amd64.tar.gz
+        amd64: sha256:8321e7f84589745cc178b5112e9ea7feb0f39bc5b68ab0a47e337d9b2747267f
+  # https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG-1.35.md
+  v1.35.8:
+    client:
+      darwin:
+        # https://dl.k8s.io/v1.35.8/kubernetes-client-darwin-amd64.tar.gz
+        amd64: sha256:7effd6e372bea822c2d11d6eb8390f3b750907d2344c20d6afd225e81878723b
+        # https://dl.k8s.io/v1.35.8/kubernetes-client-darwin-arm64.tar.gz
+        arm64: sha256:931bd9d292ae4cfc8e915d129c361e6568f80ab4f09dd8aa0d0f0b5516f7ce88
+      linux:
+        # https://dl.k8s.io/v1.35.8/kubernetes-client-linux-386.tar.gz
+        386: sha256:c1e379440fbc9355d3787176466ba22b248f60f47fbde0d63ccde34ca03213d5
+        # https://dl.k8s.io/v1.35.8/kubernetes-client-linux-amd64.tar.gz
+        amd64: sha256:cdd453649bb1550ebd747026c65e4938d68b6f0bf580ac93fb1975ce975a97d0
+        # https://dl.k8s.io/v1.35.8/kubernetes-client-linux-arm.tar.gz
+        arm: sha256:5debb5a3e3b5ee921440157fe2fe9f195c5fa07ea88ee105d4aa331416244b2a
+        # https://dl.k8s.io/v1.35.8/kubernetes-client-linux-arm64.tar.gz
+        arm64: sha256:94e614536d22e34a95b57ab78f86ac2b13d21f5a3a910c18c5014511a9bfd551
+        # https://dl.k8s.io/v1.35.8/kubernetes-client-linux-ppc64le.tar.gz
+        ppc64le: sha256:2ca9397abd72691db07a4fa4135998ca271a165ee472afbe77ec377aa2e769cd
+        # https://dl.k8s.io/v1.35.8/kubernetes-client-linux-s390x.tar.gz
+        s390x: sha256:1382180c7de5a508005c4dbc0cbf14f7ae90bd23917d9f2cf0a7db6796f66037
+      windows:
+        # https://dl.k8s.io/v1.35.8/kubernetes-client-windows-386.tar.gz
+        386: sha256:97d786f126003481cd54f2c05c99b97649a0e6e984806dd223e287a7e1a599a2
+        # https://dl.k8s.io/v1.35.8/kubernetes-client-windows-amd64.tar.gz
+        amd64: sha256:4444f69a47955d63a33fdacab2217d71347a9ecaf4bd4a99b097d264d1b3c30f
+        # https://dl.k8s.io/v1.35.8/kubernetes-client-windows-arm64.tar.gz
+        arm64: sha256:0608cf5da52542554708ec3ecba68ea3793bfc6a0bb9944c7a9065ca03381be7
+    server:
+      linux:
+        # https://dl.k8s.io/v1.35.8/kubernetes-server-linux-amd64.tar.gz
+        amd64: sha256:1611c0d97c05ae03334372647d3b8439cf83e383b901d55ff415f1e54534b4a8
+        # https://dl.k8s.io/v1.35.8/kubernetes-server-linux-arm64.tar.gz
+        arm64: sha256:629a1d3617845483523ef36e0b1d2fe55cf814705089037ac3aac23e015320c7
+        # https://dl.k8s.io/v1.35.8/kubernetes-server-linux-ppc64le.tar.gz
+        ppc64le: sha256:31544590448bb802bfe566fbe49e06855bcc4f62a97d0f724670875dde198cba
+        # https://dl.k8s.io/v1.35.8/kubernetes-server-linux-s390x.tar.gz
+        s390x: sha256:a71c5945760e7710b6d36995eeaa3d055f01fbd36ad58707c1a4fdc84e0593c7
+    node:
+      linux:
+        # https://dl.k8s.io/v1.35.8/kubernetes-node-linux-amd64.tar.gz
+        amd64: sha256:1a6d8f4007f4030188a6a2296ac3bea6adddfa5b1c6c19c23990420c3c76c3d6
+        # https://dl.k8s.io/v1.35.8/kubernetes-node-linux-arm64.tar.gz
+        arm64: sha256:44bdeaab738ada77b8230974034181725e9aa7dde6c96689c0921316fad2bd2a
+        # https://dl.k8s.io/v1.35.8/kubernetes-node-linux-ppc64le.tar.gz
+        ppc64le: sha256:94cc21e1c0f7aa1ca5ba21388d4ad0533a035272da095d5b162fb5c64102ae97
+        # https://dl.k8s.io/v1.35.8/kubernetes-node-linux-s390x.tar.gz
+        s390x: sha256:f008bab39003adecff81e9a87f8b87e77842fbee27bee2a60881737f02c0b98b
+      windows:
+        # https://dl.k8s.io/v1.35.8/kubernetes-node-windows-amd64.tar.gz
+        amd64: sha256:cb2f6d9696ced894895dd0fa55af9bcacd45ed2126fefe51de7dbd6c7c15bca1
+  # https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG-1.35.md
+  v1.35.9:
+    client:
+      darwin:
+        # https://dl.k8s.io/v1.35.9/kubernetes-client-darwin-amd64.tar.gz
+        amd64: sha256:7f267f833278ac94559cb16094c305f72abc1f7e1800226e7b7e812f4ede96de
+        # https://dl.k8s.io/v1.35.9/kubernetes-client-darwin-arm64.tar.gz
+        arm64: sha256:f4991c61c7eefc04a7ab0dfd30d3f34db779467ea256641a3ceb0f961cdf03b4
+      linux:
+        # https://dl.k8s.io/v1.35.9/kubernetes-client-linux-386.tar.gz
+        386: sha256:9b2a3ac16a6ee758e4aac37d3a83121a6dd210bcca69b5ca6d98754bb1195fb7
+        # https://dl.k8s.io/v1.35.9/kubernetes-client-linux-amd64.tar.gz
+        amd64: sha256:21d47bedade3f889fc170b0ebc6ec21864f863f98df95e13cc5af7e35703724a
+        # https://dl.k8s.io/v1.35.9/kubernetes-client-linux-arm.tar.gz
+        arm: sha256:a96ee909c613ac6268de3b7eb179fac1216df63e6e29d2870fdf959fb1787649
+        # https://dl.k8s.io/v1.35.9/kubernetes-client-linux-arm64.tar.gz
+        arm64: sha256:bf893847d8709945a184ddaf76b55b1b2ae8c0261dd5f462da7007be7f5ce0ad
+        # https://dl.k8s.io/v1.35.9/kubernetes-client-linux-ppc64le.tar.gz
+        ppc64le: sha256:12ab5163e5dee49e5df8a396fb95c1258ad44f1fc5f4f931e47c75ed64d699df
+        # https://dl.k8s.io/v1.35.9/kubernetes-client-linux-s390x.tar.gz
+        s390x: sha256:269ed41ca895b8899ee6ba57ce436266dc5edad89782a43766434dfc710e0f86
+      windows:
+        # https://dl.k8s.io/v1.35.9/kubernetes-client-windows-386.tar.gz
+        386: sha256:86af46e719dd049a1ba16074eaa9c3f78d9232610db9e8bed28b79304e99d38d
+        # https://dl.k8s.io/v1.35.9/kubernetes-client-windows-amd64.tar.gz
+        amd64: sha256:b059da5b0200221d3064de7a9610c135c2eb028da0ed9e579bce930c044655bf
+        # https://dl.k8s.io/v1.35.9/kubernetes-client-windows-arm64.tar.gz
+        arm64: sha256:e5a28d5a338f4d91497f69e091f8fd199d97e75ea6d82945ba69be0a1fbeae93
+    server:
+      linux:
+        # https://dl.k8s.io/v1.35.9/kubernetes-server-linux-amd64.tar.gz
+        amd64: sha256:fcf751b434aa8eb4508002d13967449b61b16b2bf9b559920f58540b9e492894
+        # https://dl.k8s.io/v1.35.9/kubernetes-server-linux-arm64.tar.gz
+        arm64: sha256:2e2ffe82b4d5151881130dba982b739a0dd6d15c740e06217fbebb2aeb908da6
+        # https://dl.k8s.io/v1.35.9/kubernetes-server-linux-ppc64le.tar.gz
+        ppc64le: sha256:4a02ff6559366ef0714e0e8a88327242be7706b9398dbb44d57da6047ffeb430
+        # https://dl.k8s.io/v1.35.9/kubernetes-server-linux-s390x.tar.gz
+        s390x: sha256:39bb48889695e527a499358a78fc9f857c5b91e1a7780f4d8684f4c8c56757a9
+    node:
+      linux:
+        # https://dl.k8s.io/v1.35.9/kubernetes-node-linux-amd64.tar.gz
+        amd64: sha256:7ecc7a21d856ae06b723b3365ce64f71f80e7361f947f10f1e09bd99a4463c03
+        # https://dl.k8s.io/v1.35.9/kubernetes-node-linux-arm64.tar.gz
+        arm64: sha256:9971e4812ad7bcfa104b1e523cbf0344790301dfa51e5eca2b209e488772cc4b
+        # https://dl.k8s.io/v1.35.9/kubernetes-node-linux-ppc64le.tar.gz
+        ppc64le: sha256:67f0cf94c18cd5c3136f6043b9d5c3cbf0cd9cbbb2ab306cdc75a8a8bfb38afa
+        # https://dl.k8s.io/v1.35.9/kubernetes-node-linux-s390x.tar.gz
+        s390x: sha256:4a7bd6729cd8ed7cf30fa6f36fc374ee831d488a0f988ac25e360655ade1d696
+      windows:
+        # https://dl.k8s.io/v1.35.9/kubernetes-node-windows-amd64.tar.gz
+        amd64: sha256:ab3291ca4687eeacddb966763ee6974b6cd4e3c204adc0598ba952fbf3358b0c
+  # https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG-1.35.md
+  v1.35.10:
+    client:
+      darwin:
+        # https://dl.k8s.io/v1.35.10/kubernetes-client-darwin-amd64.tar.gz
+        amd64: sha256:f5df4d689027d17ca4f21f722c1c3c1b33e27202a73df6a2db23097f43bb69ed
+        # https://dl.k8s.io/v1.35.10/kubernetes-client-darwin-arm64.tar.gz
+        arm64: sha256:e299e9719a707c78facf5b5b96c204352e41e9ebd2a95f071c0ce0969db61604
+      linux:
+        # https://dl.k8s.io/v1.35.10/kubernetes-client-linux-386.tar.gz
+        386: sha256:06d97e7f1248270f151e87c4e868078a300846ff5d03a7518800734d3f1f65bf
+        # https://dl.k8s.io/v1.35.10/kubernetes-client-linux-amd64.tar.gz
+        amd64: sha256:e4c32fb08f50977649f6ca9b1b8439326884c25d48c7b1c22ed0b1904e9c2448
+        # https://dl.k8s.io/v1.35.10/kubernetes-client-linux-arm.tar.gz
+        arm: sha256:4d07be47d9c0bff1268e731014571e1b7270be294574f55d0788f902c4efdb6d
+        # https://dl.k8s.io/v1.35.10/kubernetes-client-linux-arm64.tar.gz
+        arm64: sha256:079c51a5f5f061c20fdbc2f461ada9505311aa8c9513394521f96f0c52466e9e
+        # https://dl.k8s.io/v1.35.10/kubernetes-client-linux-ppc64le.tar.gz
+        ppc64le: sha256:bd90642325c72a462332090a0e5e834536f6209a41f1abfe6ea9cc2af81123e0
+        # https://dl.k8s.io/v1.35.10/kubernetes-client-linux-s390x.tar.gz
+        s390x: sha256:0d20b1e1976d94bd847a91109e0b0e7da3c1f684d9298a3df8a6ca0833b318dc
+      windows:
+        # https://dl.k8s.io/v1.35.10/kubernetes-client-windows-386.tar.gz
+        386: sha256:0ac91cfa2553e98d8626ed920475c23a37f4a5988f83aad4e4b94ee9ba0bfa82
+        # https://dl.k8s.io/v1.35.10/kubernetes-client-windows-amd64.tar.gz
+        amd64: sha256:4c76580dcc25f24f04c5a5e164f719d6217358ec3c27dc48ecee86787b910fcb
+        # https://dl.k8s.io/v1.35.10/kubernetes-client-windows-arm64.tar.gz
+        arm64: sha256:824fe0185e4207cd65d475ada0e75f843cc71f12a5eab0829aaebc30d0860775
+    server:
+      linux:
+        # https://dl.k8s.io/v1.35.10/kubernetes-server-linux-amd64.tar.gz
+        amd64: sha256:260c4efd1f298136661d40004c7df0fbd4ddd54875d9dcbafa1e6c3580fac35b
+        # https://dl.k8s.io/v1.35.10/kubernetes-server-linux-arm64.tar.gz
+        arm64: sha256:337982e3d5825f60d989b440c5ef441051ffec54659e9b11a7cdcaf218270157
+        # https://dl.k8s.io/v1.35.10/kubernetes-server-linux-ppc64le.tar.gz
+        ppc64le: sha256:14161b90b6f7db299ca074fa44bcbda08ee35f77723cb824b7b6a7ef512f8c71
+        # https://dl.k8s.io/v1.35.10/kubernetes-server-linux-s390x.tar.gz
+        s390x: sha256:4d3e141828c49411cf1fd9ad24164077db80fa21f3dee385cb2a365bafa04430
+    node:
+      linux:
+        # https://dl.k8s.io/v1.35.10/kubernetes-node-linux-amd64.tar.gz
+        amd64: sha256:ada25e40ecf7405dd501defa333de98d005d7bdb887e0fd39ae6d0ab94ee7323
+        # https://dl.k8s.io/v1.35.10/kubernetes-node-linux-arm64.tar.gz
+        arm64: sha256:10ea5739c8270de1c9db1f1ed2869b14a94cc1ce67b13ed05e821da074404c17
+        # https://dl.k8s.io/v1.35.10/kubernetes-node-linux-ppc64le.tar.gz
+        ppc64le: sha256:3391ad8d2d1fda7caf8b8ea1e8ea4e453333f0e263911e79597ed3513d1ff9b0
+        # https://dl.k8s.io/v1.35.10/kubernetes-node-linux-s390x.tar.gz
+        s390x: sha256:51816892a012b5488f61a79f1cb885419e22a05641bbf59235b8bee0ca2a3b3e
+      windows:
+        # https://dl.k8s.io/v1.35.10/kubernetes-node-windows-amd64.tar.gz
+        amd64: sha256:3df24cf9e07222b01b9e8c3adf31ab618309085fcc50738a06aa1241eb8ad8b3
+  # https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG-1.35.md
+  v1.35.11:
+    client:
+      darwin:
+        # https://dl.k8s.io/v1.35.11/kubernetes-client-darwin-amd64.tar.gz
+        amd64: sha256:d185416f37c24faa78b4e888787b6039e862a7856d5a375bee0389814b4f4a54
+        # https://dl.k8s.io/v1.35.11/kubernetes-client-darwin-arm64.tar.gz
+        arm64: sha256:8b5c1ad2106637e17bddd4f57e6239fd16cf4c0a469cfe4ef14857903a8a3db1
+      linux:
+        # https://dl.k8s.io/v1.35.11/kubernetes-client-linux-386.tar.gz
+        386: sha256:ae63e8d950074a43be46ad59b5e188a44d60b27cc9dc6246d3c201d7b110d46c
+        # https://dl.k8s.io/v1.35.11/kubernetes-client-linux-amd64.tar.gz
+        amd64: sha256:edd306e1b64f7e41606400e68d4d7dfc6206dae7127f3d82c2290f30711e313a
+        # https://dl.k8s.io/v1.35.11/kubernetes-client-linux-arm.tar.gz
+        arm: sha256:659b7329c9d994671c3acb1e20dd84889de357156119cbaa728522bb093cc7fd
+        # https://dl.k8s.io/v1.35.11/kubernetes-client-linux-arm64.tar.gz
+        arm64: sha256:9461e4f75ba1fa09ef2b47c84e61c04e66bc33a8bd95f0ca6bf19d724f520795
+        # https://dl.k8s.io/v1.35.11/kubernetes-client-linux-ppc64le.tar.gz
+        ppc64le: sha256:3c207a7865af61dcf7479f96d892ef54805820d7243157018e0f993d4b4e3527
+        # https://dl.k8s.io/v1.35.11/kubernetes-client-linux-s390x.tar.gz
+        s390x: sha256:75198221f0ae7976c4bd4c932c12d956c2ae8822ea1923dd5fc3f7071401562a
+      windows:
+        # https://dl.k8s.io/v1.35.11/kubernetes-client-windows-386.tar.gz
+        386: sha256:0fd04f92f62bd2e8cdc94f0689079960cff99902db27efa08c8f0efa2ba212fd
+        # https://dl.k8s.io/v1.35.11/kubernetes-client-windows-amd64.tar.gz
+        amd64: sha256:566175ed6e248c1e26f8bf034693531df0b8d8b481e322f2ecc9790fb69f1483
+        # https://dl.k8s.io/v1.35.11/kubernetes-client-windows-arm64.tar.gz
+        arm64: sha256:e166cd956af1dce34cba92a836919c5e3573083c6fe40609e2d56178e362d47e
+    server:
+      linux:
+        # https://dl.k8s.io/v1.35.11/kubernetes-server-linux-amd64.tar.gz
+        amd64: sha256:b8b971dda91c9abd0ea9838722c3916210c5b628914b7e216df1ce2a092c71be
+        # https://dl.k8s.io/v1.35.11/kubernetes-server-linux-arm64.tar.gz
+        arm64: sha256:c2c5b528318c4f847614ff83ffc03a6145e9bec0ed900ceb488befeef89e22a1
+        # https://dl.k8s.io/v1.35.11/kubernetes-server-linux-ppc64le.tar.gz
+        ppc64le: sha256:b048aa4ba78168c29429c68b3c70105720d0bf37654ddb82997850c330ce2d5e
+        # https://dl.k8s.io/v1.35.11/kubernetes-server-linux-s390x.tar.gz
+        s390x: sha256:1e325f40f1436a57e4590ff063b7fbcb0d3c042a19fcea582baae814beafc8ab
+    node:
+      linux:
+        # https://dl.k8s.io/v1.35.11/kubernetes-node-linux-amd64.tar.gz
+        amd64: sha256:0ffddce56c754988eb779b656ed269c07eb441af92b7e498959a01380061134b
+        # https://dl.k8s.io/v1.35.11/kubernetes-node-linux-arm64.tar.gz
+        arm64: sha256:c24a6e425d154afcdad87495278b00008ec51cfcefe7d68a94760544f924dafa
+        # https://dl.k8s.io/v1.35.11/kubernetes-node-linux-ppc64le.tar.gz
+        ppc64le: sha256:fd532a1b39019c462ded75f80ade43055f8ba18d67d329f2f896bedd4959127a
+        # https://dl.k8s.io/v1.35.11/kubernetes-node-linux-s390x.tar.gz
+        s390x: sha256:bf4aa449a27807774d36c9e0c8baab6948c4e4f84c25a1548378a5e73e9e8249
+      windows:
+        # https://dl.k8s.io/v1.35.11/kubernetes-node-windows-amd64.tar.gz
+        amd64: sha256:352ce4125232925706ef392043b65b6a0904480fd4801a1cb625587d23c81f2e
   # https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG-1.36.md
   v1.36.0:
     client:
@@ -4392,3 +5565,564 @@ kubernetes_checksums:
       windows:
         # https://dl.k8s.io/v1.36.0/kubernetes-node-windows-amd64.tar.gz
         amd64: sha256:6f58371d4664af48a4c73083b5864fb377f2148efd705ab5613e16af5d29eba8
+  # https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG-1.36.md
+  v1.36.1:
+    client:
+      darwin:
+        # https://dl.k8s.io/v1.36.1/kubernetes-client-darwin-amd64.tar.gz
+        amd64: sha256:0f5f960148eeaf62e0ecc1c78ae2feb03941b8c7a713c5ee3d0dc129bac9b132
+        # https://dl.k8s.io/v1.36.1/kubernetes-client-darwin-arm64.tar.gz
+        arm64: sha256:696196a5dd5082ab1743d8f600dacdb7e9011c8f80962b0c19efa7a84ec85c8d
+      linux:
+        # https://dl.k8s.io/v1.36.1/kubernetes-client-linux-386.tar.gz
+        386: sha256:ab7d726c1f73a748d8f97ecbed499b8430ea467a66174e7850122da0526b9e65
+        # https://dl.k8s.io/v1.36.1/kubernetes-client-linux-amd64.tar.gz
+        amd64: sha256:c3b5202190a11e6ea93844e21cf5e6ff211893bf5c3659cd7b3efb24247a2367
+        # https://dl.k8s.io/v1.36.1/kubernetes-client-linux-arm.tar.gz
+        arm: sha256:620a47c10ee5a3e67b013923b244db8a9ddafa86181729c59dbe701893a5769d
+        # https://dl.k8s.io/v1.36.1/kubernetes-client-linux-arm64.tar.gz
+        arm64: sha256:fa5cd724244d9df67ff841f89165d20eb3f6ab1027d4de880795629c7b8db92d
+        # https://dl.k8s.io/v1.36.1/kubernetes-client-linux-ppc64le.tar.gz
+        ppc64le: sha256:2d25212dc2ed87c9be49e284e731f0def1517ed2253e74a8bd67d34fb15e1c10
+        # https://dl.k8s.io/v1.36.1/kubernetes-client-linux-s390x.tar.gz
+        s390x: sha256:cb1c6a8730b6b484ddaa5d761b0910c28d1b52687e46c39aaf4125bd5b6ae1ce
+      windows:
+        # https://dl.k8s.io/v1.36.1/kubernetes-client-windows-386.tar.gz
+        386: sha256:199abdb3e79d240f7572e6f0280c32ab5eb3c4aab338d281f4b6ee6c8392cc4e
+        # https://dl.k8s.io/v1.36.1/kubernetes-client-windows-amd64.tar.gz
+        amd64: sha256:86db29b2277467acb57a3851d8b9533f8ee29c389a5c64fb51210388582b35ad
+        # https://dl.k8s.io/v1.36.1/kubernetes-client-windows-arm64.tar.gz
+        arm64: sha256:69a01ce74c2a2d8b45b1d8d7a1ab007504431fa389a554aca1de9eed13a55e95
+    server:
+      linux:
+        # https://dl.k8s.io/v1.36.1/kubernetes-server-linux-amd64.tar.gz
+        amd64: sha256:70803f952243fd568d5b2f2e89c70b50decd4f6ee68b5833a9a374bda1f788a3
+        # https://dl.k8s.io/v1.36.1/kubernetes-server-linux-arm64.tar.gz
+        arm64: sha256:36cf6fd234517a846ef490e9b97f084ecaa2a0775a77ecb6fd08b7a96f602b55
+        # https://dl.k8s.io/v1.36.1/kubernetes-server-linux-ppc64le.tar.gz
+        ppc64le: sha256:958be0668ff8c0462c365cd7f9cbaadb804ecfbbd8c2eac58c3e6b6d82198a03
+        # https://dl.k8s.io/v1.36.1/kubernetes-server-linux-s390x.tar.gz
+        s390x: sha256:000ae38a96d83531682f94dd5117a2280623428823c19f902703aa6d11208ce6
+    node:
+      linux:
+        # https://dl.k8s.io/v1.36.1/kubernetes-node-linux-amd64.tar.gz
+        amd64: sha256:60963b2e566d30c3e7feb18d09fe123e894bed518d6e90c1272f93f7e2ef9634
+        # https://dl.k8s.io/v1.36.1/kubernetes-node-linux-arm64.tar.gz
+        arm64: sha256:5b89cc20739089dd949bfc87e40520c771164b5c2e0b2597bb67f12bddd49ece
+        # https://dl.k8s.io/v1.36.1/kubernetes-node-linux-ppc64le.tar.gz
+        ppc64le: sha256:477cbe1fc42f7d18d8716365fe650928950e0eeb51f926a2b7ded1b175b2beb3
+        # https://dl.k8s.io/v1.36.1/kubernetes-node-linux-s390x.tar.gz
+        s390x: sha256:591f3eb722a58bf63f23d917696b3eeb0f48242e12a0baaea2f8828b5ec7f938
+      windows:
+        # https://dl.k8s.io/v1.36.1/kubernetes-node-windows-amd64.tar.gz
+        amd64: sha256:d4eec2c94d293ec4a76d3c43122d4b3942f45e955cf15dee98066cc3fd2dece0
+  # https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG-1.36.md
+  v1.36.2:
+    client:
+      darwin:
+        # https://dl.k8s.io/v1.36.2/kubernetes-client-darwin-amd64.tar.gz
+        amd64: sha256:42ec1026360709f3d725eca049a769f1108591301b5c173277602f07540b8656
+        # https://dl.k8s.io/v1.36.2/kubernetes-client-darwin-arm64.tar.gz
+        arm64: sha256:67c6831e897242f13a89d3ad9421bf34c15396755bd77a48422ec46b9619fbfe
+      linux:
+        # https://dl.k8s.io/v1.36.2/kubernetes-client-linux-386.tar.gz
+        386: sha256:c0d8a731b1e29569ace362e685f84f8f901ba3cb9964a395076164e055742c5b
+        # https://dl.k8s.io/v1.36.2/kubernetes-client-linux-amd64.tar.gz
+        amd64: sha256:071576329cbe62a02c4350824053bffbe1ff9371b8363577e669ad97b8e5a375
+        # https://dl.k8s.io/v1.36.2/kubernetes-client-linux-arm.tar.gz
+        arm: sha256:0965239bc7757759158f031cc60ecae649120d5ef1c34b4594cda3489d7dcde3
+        # https://dl.k8s.io/v1.36.2/kubernetes-client-linux-arm64.tar.gz
+        arm64: sha256:e5d41f1eac31ea49b0ad5db5c63f569696b74d0a7399d09873ad6999f7a4d9dc
+        # https://dl.k8s.io/v1.36.2/kubernetes-client-linux-ppc64le.tar.gz
+        ppc64le: sha256:057a2fc12015ca626a57e419d7ac738f0dfce9d8e1f2eb299c26241dfff1a159
+        # https://dl.k8s.io/v1.36.2/kubernetes-client-linux-s390x.tar.gz
+        s390x: sha256:7f30e054bbdf44e5bc84c4295b01b179dd646d2816c3d1782804ddedc74d2fc6
+      windows:
+        # https://dl.k8s.io/v1.36.2/kubernetes-client-windows-386.tar.gz
+        386: sha256:e38915ca767754665d058d68280326e68f07096bc43a4df862151177d654c098
+        # https://dl.k8s.io/v1.36.2/kubernetes-client-windows-amd64.tar.gz
+        amd64: sha256:4f026a36ca22452364b5893c495053629f9532c6a2d796946d31079766d3debd
+        # https://dl.k8s.io/v1.36.2/kubernetes-client-windows-arm64.tar.gz
+        arm64: sha256:24e3511c6303a382f9d2ac9bf20e010c80a6a5944ea30f756e0d5cc9b29e87af
+    server:
+      linux:
+        # https://dl.k8s.io/v1.36.2/kubernetes-server-linux-amd64.tar.gz
+        amd64: sha256:a87298665748685c6ea595f6cb1dd8b437b4148cb7f40ab9dc7d88d2da18e7df
+        # https://dl.k8s.io/v1.36.2/kubernetes-server-linux-arm64.tar.gz
+        arm64: sha256:fb072af40057be271d3a7175b7c7689c719b02fb8bb00027b4a03821cd37e9bb
+        # https://dl.k8s.io/v1.36.2/kubernetes-server-linux-ppc64le.tar.gz
+        ppc64le: sha256:e64364f09ca7d215bb3187f40e9403dac01968df5b3b80899a4f0eddbda97058
+        # https://dl.k8s.io/v1.36.2/kubernetes-server-linux-s390x.tar.gz
+        s390x: sha256:14046af3eb8af2f7e18b8f835601f934601d3cd87f0646c6695fa0e79a574208
+    node:
+      linux:
+        # https://dl.k8s.io/v1.36.2/kubernetes-node-linux-amd64.tar.gz
+        amd64: sha256:7d6ac2be173cafae58d2f0f97ace22bd52bc6b1ea5910f89b3f4db1b35299e59
+        # https://dl.k8s.io/v1.36.2/kubernetes-node-linux-arm64.tar.gz
+        arm64: sha256:3e56ae83598698292d495a00d7a49cac9ac48e520ac0defca579f8b76bd487c4
+        # https://dl.k8s.io/v1.36.2/kubernetes-node-linux-ppc64le.tar.gz
+        ppc64le: sha256:39c14fa9c435ad976d3247eeed9ea5f40eb3719f630874377d04ae94bc691362
+        # https://dl.k8s.io/v1.36.2/kubernetes-node-linux-s390x.tar.gz
+        s390x: sha256:f0a76f85e732751c59750b91eaa0a6a89eff9eecd8f6274362a8b0388b84cdb0
+      windows:
+        # https://dl.k8s.io/v1.36.2/kubernetes-node-windows-amd64.tar.gz
+        amd64: sha256:ca2896e79e8b9919267eab3f96039fbbd8896dd4e74c36e12b859c287a9f7a12
+  # https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG-1.36.md
+  v1.36.3:
+    client:
+      darwin:
+        # https://dl.k8s.io/v1.36.3/kubernetes-client-darwin-amd64.tar.gz
+        amd64: sha256:2abe0bd0276b4258379c622056657b36312ef6d485dfb49b586fe28f2e278025
+        # https://dl.k8s.io/v1.36.3/kubernetes-client-darwin-arm64.tar.gz
+        arm64: sha256:fc7401dde85789033f51ef7cbe40bada44871b83853c9429aebbad408fa84901
+      linux:
+        # https://dl.k8s.io/v1.36.3/kubernetes-client-linux-386.tar.gz
+        386: sha256:83f126585f8cdbef3045f416e81d50faa53994d3e0396c37e20623c003f1d991
+        # https://dl.k8s.io/v1.36.3/kubernetes-client-linux-amd64.tar.gz
+        amd64: sha256:8c57ae791d1dd785fa145d6a3f37dad822474130254a4b3787f6e47a8166eb26
+        # https://dl.k8s.io/v1.36.3/kubernetes-client-linux-arm.tar.gz
+        arm: sha256:04be3735d41a07602f532259abbca3744234d0586487b5f0d159dd8ea83c0115
+        # https://dl.k8s.io/v1.36.3/kubernetes-client-linux-arm64.tar.gz
+        arm64: sha256:0fec0779fa60acd12c0388dd56da4a3e48bad2f9f8e7b29f9d89362ae2f433e5
+        # https://dl.k8s.io/v1.36.3/kubernetes-client-linux-ppc64le.tar.gz
+        ppc64le: sha256:a0e6514456d9b05ce8e9d2d0ed2ad37274df99d9d53db581a18fc99cb44a1ceb
+        # https://dl.k8s.io/v1.36.3/kubernetes-client-linux-s390x.tar.gz
+        s390x: sha256:fbde7afa67a9eade49bac257a8643d272e454da17909156a80bd308457f5fc5b
+      windows:
+        # https://dl.k8s.io/v1.36.3/kubernetes-client-windows-386.tar.gz
+        386: sha256:b93d8ea6cf7de2992536799b60dc6e599f3cc8be0457c8d625d6bf0c270faaa0
+        # https://dl.k8s.io/v1.36.3/kubernetes-client-windows-amd64.tar.gz
+        amd64: sha256:ff242ebc2e12e554101186d2e439a11102d75f637fbe2631e6ad6f8bdadec6b0
+        # https://dl.k8s.io/v1.36.3/kubernetes-client-windows-arm64.tar.gz
+        arm64: sha256:66a3c251d2eaaf6505ce68c988c5384b72380db189aee215a187973b7713ceaf
+    server:
+      linux:
+        # https://dl.k8s.io/v1.36.3/kubernetes-server-linux-amd64.tar.gz
+        amd64: sha256:401f6286a17a37b0a546c87d6ba294bc6cee9f54095cf4c793162110e501b02a
+        # https://dl.k8s.io/v1.36.3/kubernetes-server-linux-arm64.tar.gz
+        arm64: sha256:8895f00a94b22032c662f76f91a67cf7ae85a374e0fbc0500fae9e08d08c3d1a
+        # https://dl.k8s.io/v1.36.3/kubernetes-server-linux-ppc64le.tar.gz
+        ppc64le: sha256:5dffbb86b883dee9300498792e21fcb745277a76896528a81fd6b7d27a769a67
+        # https://dl.k8s.io/v1.36.3/kubernetes-server-linux-s390x.tar.gz
+        s390x: sha256:a6da6850f121430ccead5c9af5efa67c3a6d7a5c79f5ff21cb1025595a4dccca
+    node:
+      linux:
+        # https://dl.k8s.io/v1.36.3/kubernetes-node-linux-amd64.tar.gz
+        amd64: sha256:fe35c2a4c224a262576a212ac16ba271455440592a779a596d1cbd5b335955fe
+        # https://dl.k8s.io/v1.36.3/kubernetes-node-linux-arm64.tar.gz
+        arm64: sha256:14dc2ce11fb0b0fe34c1442ec94142b1a0b445f453c1a373310a79998977f0ae
+        # https://dl.k8s.io/v1.36.3/kubernetes-node-linux-ppc64le.tar.gz
+        ppc64le: sha256:14d8d842d2c1c16fcf42e3b161ca13afbe397c7cc65f38e86630b40ba77a9421
+        # https://dl.k8s.io/v1.36.3/kubernetes-node-linux-s390x.tar.gz
+        s390x: sha256:45acbb2e0d5f68e6738a327e3a949b53349a8d064c5c36f8c0f875c0c2253c34
+      windows:
+        # https://dl.k8s.io/v1.36.3/kubernetes-node-windows-amd64.tar.gz
+        amd64: sha256:ae5110108ca7e89997bf0ffb88158d04947f9fef66a93228aef589991e67d723
+  # https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG-1.36.md
+  v1.36.4:
+    client:
+      darwin:
+        # https://dl.k8s.io/v1.36.4/kubernetes-client-darwin-amd64.tar.gz
+        amd64: sha256:76467e11de9d51291417175f34de988af0d965742bafb247a34d45cac9c516b2
+        # https://dl.k8s.io/v1.36.4/kubernetes-client-darwin-arm64.tar.gz
+        arm64: sha256:0355f416abd2fdfc26be60915c46700a1ca6991c1f2e46f6d0d792fc9d097ca4
+      linux:
+        # https://dl.k8s.io/v1.36.4/kubernetes-client-linux-386.tar.gz
+        386: sha256:e83953edffc7593d10c7a7141a411953eb3b3110cdfce0b6a3c9138f99a2dec2
+        # https://dl.k8s.io/v1.36.4/kubernetes-client-linux-amd64.tar.gz
+        amd64: sha256:fc1bf304d6f145b059a27794e213c12275b18ba87420332675fb357d16004249
+        # https://dl.k8s.io/v1.36.4/kubernetes-client-linux-arm.tar.gz
+        arm: sha256:71e00eb040b19f817e75b59bcd8a01d5157f240e6a4686285a85eb2ad3e54f72
+        # https://dl.k8s.io/v1.36.4/kubernetes-client-linux-arm64.tar.gz
+        arm64: sha256:b0c68587398b1e3fdc04cdd740be7a0eae0099af83b421b0130e3c9dc8a2e83f
+        # https://dl.k8s.io/v1.36.4/kubernetes-client-linux-ppc64le.tar.gz
+        ppc64le: sha256:3e0a091717bb62bcedbe50700c82021d1b44e692ade807d29bb42ed56fdce480
+        # https://dl.k8s.io/v1.36.4/kubernetes-client-linux-s390x.tar.gz
+        s390x: sha256:c3f7d81ca3e1c4cd764fb12b324814caf227460b692bd27bdfc7aaf7856f71b1
+      windows:
+        # https://dl.k8s.io/v1.36.4/kubernetes-client-windows-386.tar.gz
+        386: sha256:bc58a308f6c41070e3a84350da9e71ab1496459cf0a4803719c6bc1399626dcf
+        # https://dl.k8s.io/v1.36.4/kubernetes-client-windows-amd64.tar.gz
+        amd64: sha256:c9541043e19ee7384777c97eb8adb2acb3d121c1702b913b49754bd6f9810056
+        # https://dl.k8s.io/v1.36.4/kubernetes-client-windows-arm64.tar.gz
+        arm64: sha256:107f7b392380463d31a84ebc50c5c5f5e730cd96a25c356ad7a4ce4435b33fe8
+    server:
+      linux:
+        # https://dl.k8s.io/v1.36.4/kubernetes-server-linux-amd64.tar.gz
+        amd64: sha256:3e1a8a8584953cb3f907987d042ba15b641bdb1a1d3631bfe6a4dee16d96c4a5
+        # https://dl.k8s.io/v1.36.4/kubernetes-server-linux-arm64.tar.gz
+        arm64: sha256:821443439e188e463f3829b4f530a411225d619cae2d8ae677a4ea27d042140d
+        # https://dl.k8s.io/v1.36.4/kubernetes-server-linux-ppc64le.tar.gz
+        ppc64le: sha256:13cbd210efa9b9f90bc7b6d26166387c55bb1a5cbd1dd174677d6c02371575cd
+        # https://dl.k8s.io/v1.36.4/kubernetes-server-linux-s390x.tar.gz
+        s390x: sha256:4142c0190c9fb4e39b900750b9082013dd81a4267d76b06c63c2a707c475a7f2
+    node:
+      linux:
+        # https://dl.k8s.io/v1.36.4/kubernetes-node-linux-amd64.tar.gz
+        amd64: sha256:5af70e02b4c6ab546a38e37c4aab2f02dabf6152fa9e00dc903693d4ddbb950e
+        # https://dl.k8s.io/v1.36.4/kubernetes-node-linux-arm64.tar.gz
+        arm64: sha256:492422e4397b272a891fe193e93afb105696c03007a36ae3a2e2d9641295bf07
+        # https://dl.k8s.io/v1.36.4/kubernetes-node-linux-ppc64le.tar.gz
+        ppc64le: sha256:bb31d0215ebee38c77da02f7461f15bcb016e53ea83126d55b1c8b701c461814
+        # https://dl.k8s.io/v1.36.4/kubernetes-node-linux-s390x.tar.gz
+        s390x: sha256:22fae8df91fe0de593ef8a290b0240d88f48ba8e2dbf42cd633dbe567f8864ca
+      windows:
+        # https://dl.k8s.io/v1.36.4/kubernetes-node-windows-amd64.tar.gz
+        amd64: sha256:b9e2ff8b01fcb65ee0fc3409beac1f80f8f131bd98785ee748f4803bb52a5b9d
+  # https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG-1.36.md
+  v1.36.5:
+    client:
+      darwin:
+        # https://dl.k8s.io/v1.36.5/kubernetes-client-darwin-amd64.tar.gz
+        amd64: sha256:aa1a1cc73af9eca3f0452c5c572e90df289952d409f56fa469d333715e6f6a44
+        # https://dl.k8s.io/v1.36.5/kubernetes-client-darwin-arm64.tar.gz
+        arm64: sha256:cfdd99ec16f0bd0ed18c25a1350f0a72de6f1090a243fef9769abf1aff3fc8d9
+      linux:
+        # https://dl.k8s.io/v1.36.5/kubernetes-client-linux-386.tar.gz
+        386: sha256:1458dc4535b8d7b5f7417d32d92fcbf5987b8d94ec4c31032ce12e81ca14a40c
+        # https://dl.k8s.io/v1.36.5/kubernetes-client-linux-amd64.tar.gz
+        amd64: sha256:3c34ffe545b567f2be51039a0bea99ffc666c05ca573edea49355f6c20c4864e
+        # https://dl.k8s.io/v1.36.5/kubernetes-client-linux-arm.tar.gz
+        arm: sha256:562c4cb432379cff6f64271469ddea9714bf2d9749c3c5d52651717cdeeb8038
+        # https://dl.k8s.io/v1.36.5/kubernetes-client-linux-arm64.tar.gz
+        arm64: sha256:fefa1888276eaba1ae6a341cd35b8339abf5e30cab8c51c03774c2816632ceb4
+        # https://dl.k8s.io/v1.36.5/kubernetes-client-linux-ppc64le.tar.gz
+        ppc64le: sha256:c764bd0cc0499ac29391bb36d6e933b7d1ea4a3388a131e6e22919cc8e0214c9
+        # https://dl.k8s.io/v1.36.5/kubernetes-client-linux-s390x.tar.gz
+        s390x: sha256:1d1c03140fae0454429e38ecd2260025ef2f41c5e33b6b5c21aad96bc7dc20b4
+      windows:
+        # https://dl.k8s.io/v1.36.5/kubernetes-client-windows-386.tar.gz
+        386: sha256:2924a3c32fe5de5b1dbb2ebbb3852e0e4e4757a2dc1512afa8e8c76d6cf0184d
+        # https://dl.k8s.io/v1.36.5/kubernetes-client-windows-amd64.tar.gz
+        amd64: sha256:f4a5f07b0090b320d8a3cab4b1b53abcc2b9006ee64571a503badbf5a32c6d67
+        # https://dl.k8s.io/v1.36.5/kubernetes-client-windows-arm64.tar.gz
+        arm64: sha256:4befe566b26ac712434c0b0773c70062f1cc2c4eb0a6cbc0764f184d4f1d2803
+    server:
+      linux:
+        # https://dl.k8s.io/v1.36.5/kubernetes-server-linux-amd64.tar.gz
+        amd64: sha256:7f87ca9e71319d77b58e67e89637498a436bf1b058e4051376396c5a49371e11
+        # https://dl.k8s.io/v1.36.5/kubernetes-server-linux-arm64.tar.gz
+        arm64: sha256:fb33de3f2ef4f23c51e3e7ecd2e33c7ef41b11f0f63bc1a63e932d546b679254
+        # https://dl.k8s.io/v1.36.5/kubernetes-server-linux-ppc64le.tar.gz
+        ppc64le: sha256:f71143d02c0f1d4bdd68bd4da47fe2b7e8f7a98ea942f15298bf88a90483d19e
+        # https://dl.k8s.io/v1.36.5/kubernetes-server-linux-s390x.tar.gz
+        s390x: sha256:e78e43b2ff9d56276b8505c784c96797d62c8ccd6de61e42efa9bb42b285377a
+    node:
+      linux:
+        # https://dl.k8s.io/v1.36.5/kubernetes-node-linux-amd64.tar.gz
+        amd64: sha256:8b200d54a57d5a970a339f6982fdb9f6bdb98675031848119479429f4bf0a51a
+        # https://dl.k8s.io/v1.36.5/kubernetes-node-linux-arm64.tar.gz
+        arm64: sha256:c988d6f15526c8fcf5ad6799f466dd68a4710a78df5ffd32f7848adbedbcd791
+        # https://dl.k8s.io/v1.36.5/kubernetes-node-linux-ppc64le.tar.gz
+        ppc64le: sha256:5ddddfd3fca5190d1fd914755b1cd946056b7f04d895a29d6d8cf8adf197fc2c
+        # https://dl.k8s.io/v1.36.5/kubernetes-node-linux-s390x.tar.gz
+        s390x: sha256:07dafeefabf10bd4bdb3af8ba244fd243b51a9871ab2c72dbeda7afa7855a5a2
+      windows:
+        # https://dl.k8s.io/v1.36.5/kubernetes-node-windows-amd64.tar.gz
+        amd64: sha256:cb6fac66947c347354d5ce3f010a025d7e52cc3950ea528c558720cc192dccf9
+  # https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG-1.36.md
+  v1.36.6:
+    client:
+      darwin:
+        # https://dl.k8s.io/v1.36.6/kubernetes-client-darwin-amd64.tar.gz
+        amd64: sha256:5266f7fa1023528fb5812cd8b17152fed0c581e884585f1ed6157ab9ce46a82f
+        # https://dl.k8s.io/v1.36.6/kubernetes-client-darwin-arm64.tar.gz
+        arm64: sha256:a47f775aebc96908f5e68332ae481ff5db18a4aae631e1fa6826b45b454da84a
+      linux:
+        # https://dl.k8s.io/v1.36.6/kubernetes-client-linux-386.tar.gz
+        386: sha256:e2595d228a2da8b324f026bb5c01be6db5ef66944a666491875160fb1a66f67b
+        # https://dl.k8s.io/v1.36.6/kubernetes-client-linux-amd64.tar.gz
+        amd64: sha256:a260dfd8d53ad7d2e9640f0a17a4e8d8d6c9ac8e639de37668efa85ade4d4024
+        # https://dl.k8s.io/v1.36.6/kubernetes-client-linux-arm.tar.gz
+        arm: sha256:774590275c657ece862084e61ca0a53475f6d3e7efbfe8af12bb89d3ea8c924b
+        # https://dl.k8s.io/v1.36.6/kubernetes-client-linux-arm64.tar.gz
+        arm64: sha256:8ecd2a75285265724d609b4cc7db4c26c7d977209a34de789159d7150701eb44
+        # https://dl.k8s.io/v1.36.6/kubernetes-client-linux-ppc64le.tar.gz
+        ppc64le: sha256:be60586117039050c2c29fd872d86910f60fb1fc42a0771ac1647f4e9786a9ec
+        # https://dl.k8s.io/v1.36.6/kubernetes-client-linux-s390x.tar.gz
+        s390x: sha256:102df742c314e0e17ba391423caccdc0d68886ceb4f5a822a06746d6b0916966
+      windows:
+        # https://dl.k8s.io/v1.36.6/kubernetes-client-windows-386.tar.gz
+        386: sha256:c871a3af4d4b6eb28f16ab8ddb43d19e3929ee6ad459f1915ba043097013179f
+        # https://dl.k8s.io/v1.36.6/kubernetes-client-windows-amd64.tar.gz
+        amd64: sha256:8e39c22c5a0261224d0cbb95b8a0ccdf27bc361260da16c629dd4ee86f91b45b
+        # https://dl.k8s.io/v1.36.6/kubernetes-client-windows-arm64.tar.gz
+        arm64: sha256:f0457b901d1e1a94badde2428bb19e45914d2120de2fb315381c81ee4efa31ce
+    server:
+      linux:
+        # https://dl.k8s.io/v1.36.6/kubernetes-server-linux-amd64.tar.gz
+        amd64: sha256:702d6529b5eb7bfb919dab3542cd420ccf316fca6aa7c506b69169bd12b26a7c
+        # https://dl.k8s.io/v1.36.6/kubernetes-server-linux-arm64.tar.gz
+        arm64: sha256:b98364acbd4ce469bc38c57668dbee057008846b029f0980d613861dd3a10817
+        # https://dl.k8s.io/v1.36.6/kubernetes-server-linux-ppc64le.tar.gz
+        ppc64le: sha256:4e8bb73afa631f41c13b2bed65cf9ab7b9e6550931765c1a3fe8afc8d5210f1c
+        # https://dl.k8s.io/v1.36.6/kubernetes-server-linux-s390x.tar.gz
+        s390x: sha256:3df7fff21076e6456e7526890c51894641e33c1eb54f472f061b7b6481abb6d7
+    node:
+      linux:
+        # https://dl.k8s.io/v1.36.6/kubernetes-node-linux-amd64.tar.gz
+        amd64: sha256:f3608e0d9c84121b7f17a67683c6b2a4eb77ab3b320bc1c7fb4f71dc6f9fec2e
+        # https://dl.k8s.io/v1.36.6/kubernetes-node-linux-arm64.tar.gz
+        arm64: sha256:d00b3cc125995224a941511cb483fecdcddcd392a0dc3dcc0afe074292cdcd07
+        # https://dl.k8s.io/v1.36.6/kubernetes-node-linux-ppc64le.tar.gz
+        ppc64le: sha256:403a98619dd1ba21f76ddcf673fae471fdb0563a13368fddec6c1d8ff24e350e
+        # https://dl.k8s.io/v1.36.6/kubernetes-node-linux-s390x.tar.gz
+        s390x: sha256:e8cfb1ba8d2f2d125e28f8e22a652c9911fc1b8f93262f6ceddd08241419bc47
+      windows:
+        # https://dl.k8s.io/v1.36.6/kubernetes-node-windows-amd64.tar.gz
+        amd64: sha256:374094bb4fb173a2b3ac573a304a16db0d8272a02e09031dc9d69712ed504f80
+  # https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG-1.36.md
+  v1.36.7:
+    client:
+      darwin:
+        # https://dl.k8s.io/v1.36.7/kubernetes-client-darwin-amd64.tar.gz
+        amd64: sha256:e31bb84a5082785dc21d4afceff7bd741574cd42408ac1fb394318d6a98c1450
+        # https://dl.k8s.io/v1.36.7/kubernetes-client-darwin-arm64.tar.gz
+        arm64: sha256:fee9b515a33269e04be599f03cb95bf9419a61af6b040dd2ca98727eada4a748
+      linux:
+        # https://dl.k8s.io/v1.36.7/kubernetes-client-linux-386.tar.gz
+        386: sha256:6db85cdb5b17c46ebe5f6b7edd56b9090fc167c3352d1b34fc28265a09091899
+        # https://dl.k8s.io/v1.36.7/kubernetes-client-linux-amd64.tar.gz
+        amd64: sha256:300555a23eaca8bdb38c49319eab221cb2ad4f0e12e09de2dc3e4b302b57b0bd
+        # https://dl.k8s.io/v1.36.7/kubernetes-client-linux-arm.tar.gz
+        arm: sha256:9a399d45ff7614da0722a991b0cb80fcfc22e9de8ccf7a6224cfff1119ca4750
+        # https://dl.k8s.io/v1.36.7/kubernetes-client-linux-arm64.tar.gz
+        arm64: sha256:4fd273b937afeb040e7ab43e5b7c752c90f4381164e863f16b3959ad043414be
+        # https://dl.k8s.io/v1.36.7/kubernetes-client-linux-ppc64le.tar.gz
+        ppc64le: sha256:9054f6f84dd2d67ab43e7d0eb7c2f99fae04f1f355cee607b96cd02bab3e48c3
+        # https://dl.k8s.io/v1.36.7/kubernetes-client-linux-s390x.tar.gz
+        s390x: sha256:3fe44ab93502d07eaefc486da2ff7380497a33ed97dc83f89af7879907f7f7af
+      windows:
+        # https://dl.k8s.io/v1.36.7/kubernetes-client-windows-386.tar.gz
+        386: sha256:ef043ec69e21b7cb9e88ab11d6fe4bfeac077802a86da1fd5dfcac88365551ff
+        # https://dl.k8s.io/v1.36.7/kubernetes-client-windows-amd64.tar.gz
+        amd64: sha256:d8f8a0b6677302dff2af3a86b5b1d5a058731d8b8d00cb0bcf4c5255caecfbb3
+        # https://dl.k8s.io/v1.36.7/kubernetes-client-windows-arm64.tar.gz
+        arm64: sha256:087b1fb04c43718f734cdc86e9995abc65c29f2c794c47845f0fa62384fdd04b
+    server:
+      linux:
+        # https://dl.k8s.io/v1.36.7/kubernetes-server-linux-amd64.tar.gz
+        amd64: sha256:b901008d3159bd0d41febe8a0c81365ddca3ab03de08ec670ee1352e1626ac9f
+        # https://dl.k8s.io/v1.36.7/kubernetes-server-linux-arm64.tar.gz
+        arm64: sha256:faaae038776dbdfb38c9b55dd4e83f53bdd7ac0473019f7706c623e2ef43a399
+        # https://dl.k8s.io/v1.36.7/kubernetes-server-linux-ppc64le.tar.gz
+        ppc64le: sha256:bad1ee1443a03eef237108b08320b538a0ee01239f4455a75d73aefed6e614bc
+        # https://dl.k8s.io/v1.36.7/kubernetes-server-linux-s390x.tar.gz
+        s390x: sha256:c8bc543fdbaef750a21c59d70ba064c9c151ff4b6b4ee33e89187704f0c0679b
+    node:
+      linux:
+        # https://dl.k8s.io/v1.36.7/kubernetes-node-linux-amd64.tar.gz
+        amd64: sha256:bab765be09d169f2c162ae25499562f9a8acc53c15e9a85644616a0d5cdda44d
+        # https://dl.k8s.io/v1.36.7/kubernetes-node-linux-arm64.tar.gz
+        arm64: sha256:22bd1ad2fe89febcebdd0ced90644351742f35f3d0d1a81911e20fd0ee567c6e
+        # https://dl.k8s.io/v1.36.7/kubernetes-node-linux-ppc64le.tar.gz
+        ppc64le: sha256:4791b3468d00d46e9fe0825afa84ccaa3084e49c3955b0a94bf50948aa37bf91
+        # https://dl.k8s.io/v1.36.7/kubernetes-node-linux-s390x.tar.gz
+        s390x: sha256:40a264abaab1c2d31356405753d1f4b00a7d880bcbced5273ab537897256c456
+      windows:
+        # https://dl.k8s.io/v1.36.7/kubernetes-node-windows-amd64.tar.gz
+        amd64: sha256:761e05061568a68b8e55e7992bed8e5cd0215be5d00a488056ae3ca80f22e5c9
+  # https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG-1.37.md
+  v1.37.0:
+    client:
+      darwin:
+        # https://dl.k8s.io/v1.37.0/kubernetes-client-darwin-amd64.tar.gz
+        amd64: sha256:365bf953d6378a3cc7b1c5fa28c498f17a853b7b77762f3598505179ef32caa1
+        # https://dl.k8s.io/v1.37.0/kubernetes-client-darwin-arm64.tar.gz
+        arm64: sha256:7732a7a49e7e86de552eb78288aa051eb5e3374dedf2e5eb3cefb6f585c8bfbb
+      linux:
+        # https://dl.k8s.io/v1.37.0/kubernetes-client-linux-386.tar.gz
+        386: sha256:18e9c99647aa8ac50aee3865466114a5402fc7a21fc72c44ce6a424aaa177244
+        # https://dl.k8s.io/v1.37.0/kubernetes-client-linux-amd64.tar.gz
+        amd64: sha256:537c3f35645a3751813d9c3e9744913f8e04d8d33cdbde8d03da5bc9282cfda3
+        # https://dl.k8s.io/v1.37.0/kubernetes-client-linux-arm.tar.gz
+        arm: sha256:15fcf73127c762fbd4860052ea507d15ccd85fceac8caa431b225951f41ee5cc
+        # https://dl.k8s.io/v1.37.0/kubernetes-client-linux-arm64.tar.gz
+        arm64: sha256:ec08e10287644652bd5e6eb37f98ef3d72525a749a1f43d3e632bcaf482e3fd8
+        # https://dl.k8s.io/v1.37.0/kubernetes-client-linux-ppc64le.tar.gz
+        ppc64le: sha256:334d7aa3be8944e3e4ba7b032a56b2ab598181ccf924edc0357004e57f1e496d
+        # https://dl.k8s.io/v1.37.0/kubernetes-client-linux-s390x.tar.gz
+        s390x: sha256:00b3f18530a675ca807eccc218a09bd20a2da0ba72d3270902f8fd8729c67bc3
+      windows:
+        # https://dl.k8s.io/v1.37.0/kubernetes-client-windows-386.tar.gz
+        386: sha256:e4429533b6f97ad2dd01a00b7546dbfff446a63460ff266d20b02795e840167b
+        # https://dl.k8s.io/v1.37.0/kubernetes-client-windows-amd64.tar.gz
+        amd64: sha256:7ce2bf27a61f3147d71debd64510a9d71af8f0ab89dbb43e86778a6955ac2308
+        # https://dl.k8s.io/v1.37.0/kubernetes-client-windows-arm64.tar.gz
+        arm64: sha256:1d2353263dd0a0dd7ffb61d430e3750a2056734ffd19a9e609912f64cfb4f684
+    server:
+      linux:
+        # https://dl.k8s.io/v1.37.0/kubernetes-server-linux-amd64.tar.gz
+        amd64: sha256:7f85579ab26c4cb6e652aafce20a28d902871b4becc125675ed3c470e64210d5
+        # https://dl.k8s.io/v1.37.0/kubernetes-server-linux-arm64.tar.gz
+        arm64: sha256:5c674d07d3e08aa2b85721109e133798a321fc1a3b99f4a57cf5719979968af6
+        # https://dl.k8s.io/v1.37.0/kubernetes-server-linux-ppc64le.tar.gz
+        ppc64le: sha256:05a8d67662b1e3cead492ff8efff0645aad2c7595b392a0e7d5187068d28b46d
+        # https://dl.k8s.io/v1.37.0/kubernetes-server-linux-s390x.tar.gz
+        s390x: sha256:696890656bbb2dacdecac46d2a01a5122c5fce73dce5bae9c66cd29e1ce6bde9
+    node:
+      linux:
+        # https://dl.k8s.io/v1.37.0/kubernetes-node-linux-amd64.tar.gz
+        amd64: sha256:d09ed3bc1e2007f0ec3a114bbebb4bdbb538b1060ee4ee83374e6080c2912736
+        # https://dl.k8s.io/v1.37.0/kubernetes-node-linux-arm64.tar.gz
+        arm64: sha256:ffdb68a4be1559ed2335bdfd6626ca49828208ac870e554f2db407b1a4e808b8
+        # https://dl.k8s.io/v1.37.0/kubernetes-node-linux-ppc64le.tar.gz
+        ppc64le: sha256:9fe53d30e3de979b8e9d95138ce458ff6188424302de4bc1410ec87e6b145a84
+        # https://dl.k8s.io/v1.37.0/kubernetes-node-linux-s390x.tar.gz
+        s390x: sha256:76c8e22d41086db71e2171d2f25a5db9953a5c6e8b16ef43b555e3d0da08ac95
+      windows:
+        # https://dl.k8s.io/v1.37.0/kubernetes-node-windows-amd64.tar.gz
+        amd64: sha256:0aa14854cba310e0d025c5c1cbb67eaf7dfccb63267bd2d0520f63c82a302934
+  # https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG-1.37.md
+  v1.37.1:
+    client:
+      darwin:
+        # https://dl.k8s.io/v1.37.1/kubernetes-client-darwin-amd64.tar.gz
+        amd64: sha256:a13d38f10388078bfe2b42e758f1661ba9a12321d8afa4abfe9cc02765e023ef
+        # https://dl.k8s.io/v1.37.1/kubernetes-client-darwin-arm64.tar.gz
+        arm64: sha256:b5ec8a968a3176787a02ea98eb15b2485141b7ab52629d1a684299fb6ba4c0b0
+      linux:
+        # https://dl.k8s.io/v1.37.1/kubernetes-client-linux-386.tar.gz
+        386: sha256:ecee3e6eb9acfdb7e45af114f718ed0af4bbfa25cc5505f6a2933a599499b545
+        # https://dl.k8s.io/v1.37.1/kubernetes-client-linux-amd64.tar.gz
+        amd64: sha256:2e571b66cf2d6213c16f5ed391ca6438a6eb51400f3fd3f2b3c8881f4903e45d
+        # https://dl.k8s.io/v1.37.1/kubernetes-client-linux-arm.tar.gz
+        arm: sha256:ca5894127bfc8a5c8cda0b7ed8c2f9e5d48dc17457f96f931948de7fe7c54dcc
+        # https://dl.k8s.io/v1.37.1/kubernetes-client-linux-arm64.tar.gz
+        arm64: sha256:4f0bd73d5dcdb95e634c97f88829cbefb8a97084131b6a3d9edf168c8cd07546
+        # https://dl.k8s.io/v1.37.1/kubernetes-client-linux-ppc64le.tar.gz
+        ppc64le: sha256:41b8dba7d43580b8fbda45ab16811be4c87d1f73904e91ecf6ed93f5bce5c654
+        # https://dl.k8s.io/v1.37.1/kubernetes-client-linux-s390x.tar.gz
+        s390x: sha256:f938e09d6dfeb6e6eee02cfd4807435798102b319a9537c5e744230adc9d46a9
+      windows:
+        # https://dl.k8s.io/v1.37.1/kubernetes-client-windows-386.tar.gz
+        386: sha256:c1296927901baf2be1420218e1da5f49f6e5e0c3bf2dbca73c1d8f63f94ccdd8
+        # https://dl.k8s.io/v1.37.1/kubernetes-client-windows-amd64.tar.gz
+        amd64: sha256:783d77b99d7b1b1514e761a5221001991eac31ae1867724367d26998d5e5bc18
+        # https://dl.k8s.io/v1.37.1/kubernetes-client-windows-arm64.tar.gz
+        arm64: sha256:5ba5f154435aab6d56a7f582609d28e810a038578331b6a2d0a1cfb730d43136
+    server:
+      linux:
+        # https://dl.k8s.io/v1.37.1/kubernetes-server-linux-amd64.tar.gz
+        amd64: sha256:09d6de07da48e16c0fc044d7bd19c5df0c4de7d62d27f5aa648345e80f311e18
+        # https://dl.k8s.io/v1.37.1/kubernetes-server-linux-arm64.tar.gz
+        arm64: sha256:80fbf3c925f2cdd61fb5e903b37adc2302dd84cd18d1575dede33641a70e9091
+        # https://dl.k8s.io/v1.37.1/kubernetes-server-linux-ppc64le.tar.gz
+        ppc64le: sha256:58d93739e8150059962ac114e65c429e460be615bcfc742ffa557ee180c606f3
+        # https://dl.k8s.io/v1.37.1/kubernetes-server-linux-s390x.tar.gz
+        s390x: sha256:82ea591394e16bf1feab45b393b03e6faa0a73ec326e2a38829f2bc99a62a44b
+    node:
+      linux:
+        # https://dl.k8s.io/v1.37.1/kubernetes-node-linux-amd64.tar.gz
+        amd64: sha256:956c9ac85e4245733289010c59c589af289931ee43aaab5dfdb0a6e9dff95f7f
+        # https://dl.k8s.io/v1.37.1/kubernetes-node-linux-arm64.tar.gz
+        arm64: sha256:1f11804814169a6310a74bfe671a77bb0fa0a5ccd503abe27420fa7b80ed7cf7
+        # https://dl.k8s.io/v1.37.1/kubernetes-node-linux-ppc64le.tar.gz
+        ppc64le: sha256:33f463898d35e6c81bdccf1a085d26cb6d75722b1cdb54538e9b4606598d7c30
+        # https://dl.k8s.io/v1.37.1/kubernetes-node-linux-s390x.tar.gz
+        s390x: sha256:b587228089abbe60519327f5ef829c38060c082e0a0a6d4f65d2e62ffc911c17
+      windows:
+        # https://dl.k8s.io/v1.37.1/kubernetes-node-windows-amd64.tar.gz
+        amd64: sha256:a7a3cb45c7f7de3d9a60c3368072040b13ba9320c46b11bb8844088b1096ba0d
+  # https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG-1.37.md
+  v1.37.2:
+    client:
+      darwin:
+        # https://dl.k8s.io/v1.37.2/kubernetes-client-darwin-amd64.tar.gz
+        amd64: sha256:b4eb092cd3f02d69e07d57c333dccd5db0d9873058721814faa579cedbd518e7
+        # https://dl.k8s.io/v1.37.2/kubernetes-client-darwin-arm64.tar.gz
+        arm64: sha256:36c65f13bf774c3e5431ce639fdf5037145be3add557e3eacacb991a8a61e8b1
+      linux:
+        # https://dl.k8s.io/v1.37.2/kubernetes-client-linux-386.tar.gz
+        386: sha256:f8bf38a379db939c8661683939baaee76fdc82505191ce27d6d0f5262ca9791b
+        # https://dl.k8s.io/v1.37.2/kubernetes-client-linux-amd64.tar.gz
+        amd64: sha256:9d602de5c206901b4d9cb0796f1a254f524abb892cefe14b535123bd181639da
+        # https://dl.k8s.io/v1.37.2/kubernetes-client-linux-arm.tar.gz
+        arm: sha256:31427110f96e238597b64f9e6d4e3474027088e2d8840545c293ecc053a3e97d
+        # https://dl.k8s.io/v1.37.2/kubernetes-client-linux-arm64.tar.gz
+        arm64: sha256:eb967ed027a6f66b772440e99f5d8cef90aff6bf5f73b3fc1e3faefa84ee83ab
+        # https://dl.k8s.io/v1.37.2/kubernetes-client-linux-ppc64le.tar.gz
+        ppc64le: sha256:9fd61b50acd0b1029c41c27db724ceb8b8e038e5497d8be76cf1ac52b2f627a4
+        # https://dl.k8s.io/v1.37.2/kubernetes-client-linux-s390x.tar.gz
+        s390x: sha256:7105ad8f8f2ea8fb889e873a09df82984e733a795750b9f21aee802eef380b38
+      windows:
+        # https://dl.k8s.io/v1.37.2/kubernetes-client-windows-386.tar.gz
+        386: sha256:f58b91489b40f71812a1a642cecad0bbf32f4c6860894fd39eac1bbe175f994f
+        # https://dl.k8s.io/v1.37.2/kubernetes-client-windows-amd64.tar.gz
+        amd64: sha256:dddc47dcdd49df404be80dbaaa9a9036460bf8b213c29941aaba780a44b6b6fb
+        # https://dl.k8s.io/v1.37.2/kubernetes-client-windows-arm64.tar.gz
+        arm64: sha256:83f1fe982bec2b2702be2f73872bb6615e74716ff063812d1972a487a9602983
+    server:
+      linux:
+        # https://dl.k8s.io/v1.37.2/kubernetes-server-linux-amd64.tar.gz
+        amd64: sha256:38e16f4ef1a3bf1406efa58f177b170b941e9aa6dedd0b8f1e27c2a52f1bdf38
+        # https://dl.k8s.io/v1.37.2/kubernetes-server-linux-arm64.tar.gz
+        arm64: sha256:ceb27d43ca10db57ba79b2c224d5d8e169a0e6a5611f47db8c7b8d611afab13d
+        # https://dl.k8s.io/v1.37.2/kubernetes-server-linux-ppc64le.tar.gz
+        ppc64le: sha256:580ca1d3375ef7eb40ceda88abb6e455e2d60529919d4c4f43d3c57bc5bed0cc
+        # https://dl.k8s.io/v1.37.2/kubernetes-server-linux-s390x.tar.gz
+        s390x: sha256:673d229b3ad54c11ee6238ba2ea2fb634f950a0242e8fd6e37e56fbccb1cef92
+    node:
+      linux:
+        # https://dl.k8s.io/v1.37.2/kubernetes-node-linux-amd64.tar.gz
+        amd64: sha256:fdb2c2c251379a812ce1348a324855b4758907a4dfc03095bca56fbf059973c9
+        # https://dl.k8s.io/v1.37.2/kubernetes-node-linux-arm64.tar.gz
+        arm64: sha256:cd313a8efbbb4c33d529f923fcc185c985a619cfd0263e531749e98b9cc5ac0f
+        # https://dl.k8s.io/v1.37.2/kubernetes-node-linux-ppc64le.tar.gz
+        ppc64le: sha256:3299faed9ac85323823534f51074b8cdb679abcd44a0607536184b6f7b6cee12
+        # https://dl.k8s.io/v1.37.2/kubernetes-node-linux-s390x.tar.gz
+        s390x: sha256:cd4185f6488a7056a124529a6575b5e8eeee4abaed11ecf7ce5c9b3d0f8231a7
+      windows:
+        # https://dl.k8s.io/v1.37.2/kubernetes-node-windows-amd64.tar.gz
+        amd64: sha256:7ad33a6a0db2114b22e275eda9b6eeac598d7e01dc40b7052ab1ab305ae3aa75
+  # https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG-1.37.md
+  v1.37.3:
+    client:
+      darwin:
+        # https://dl.k8s.io/v1.37.3/kubernetes-client-darwin-amd64.tar.gz
+        amd64: sha256:83e1c84c9a9494b5a658d342ae636fbd365f730c2e13f243861ab3dd10c8624e
+        # https://dl.k8s.io/v1.37.3/kubernetes-client-darwin-arm64.tar.gz
+        arm64: sha256:bb0504dd34514b90387dd6b183d6b1feb7535510a617e1b984619f7be34ba7ae
+      linux:
+        # https://dl.k8s.io/v1.37.3/kubernetes-client-linux-386.tar.gz
+        386: sha256:0ca4ec18ceab29518a9d52b2e79b65f659d8202166254b66ee46a00e16cfcc6d
+        # https://dl.k8s.io/v1.37.3/kubernetes-client-linux-amd64.tar.gz
+        amd64: sha256:458a4f0bd3116ff353a00a8e92624d7bfb7b7138436fd99d7ce97b53328ca3a0
+        # https://dl.k8s.io/v1.37.3/kubernetes-client-linux-arm.tar.gz
+        arm: sha256:afe8b9c16d3914caf9fef5ebc601994de44199742e27956b0b6489f1dd01ce18
+        # https://dl.k8s.io/v1.37.3/kubernetes-client-linux-arm64.tar.gz
+        arm64: sha256:8fdd0193bf9e2fe268b74f2229d985f3e637a99526137285e8f5cd409a64f614
+        # https://dl.k8s.io/v1.37.3/kubernetes-client-linux-ppc64le.tar.gz
+        ppc64le: sha256:40d982b301bbef9f2c3a032a0a0cc86f777af1d1767aea12423e8081f9f19cbd
+        # https://dl.k8s.io/v1.37.3/kubernetes-client-linux-s390x.tar.gz
+        s390x: sha256:71f3a11b9fada924827ef645a08fed17d58b9845914bc87ab4faa586399a3fec
+      windows:
+        # https://dl.k8s.io/v1.37.3/kubernetes-client-windows-386.tar.gz
+        386: sha256:5e3c8fc11ab29cafb2a35b76c7fc648aeb1a3c61db8b02e8d41147ed04458cca
+        # https://dl.k8s.io/v1.37.3/kubernetes-client-windows-amd64.tar.gz
+        amd64: sha256:60b0bc96f94cb1d0cec763aa71dc14739f8e18bc5567dd2c49c064854b3673ae
+        # https://dl.k8s.io/v1.37.3/kubernetes-client-windows-arm64.tar.gz
+        arm64: sha256:08dcfa07c1e2968cebc8a0f82fc6991e3f156cb708907d00eca23be7990af258
+    server:
+      linux:
+        # https://dl.k8s.io/v1.37.3/kubernetes-server-linux-amd64.tar.gz
+        amd64: sha256:929d626044d729a248891c3138a6d75246e744be04b526cefa2efb019bdde8db
+        # https://dl.k8s.io/v1.37.3/kubernetes-server-linux-arm64.tar.gz
+        arm64: sha256:4232f06799f26b5f839af1b4d628bcb3d47024f3fd8ca74d1eedc9665dad0f87
+        # https://dl.k8s.io/v1.37.3/kubernetes-server-linux-ppc64le.tar.gz
+        ppc64le: sha256:f0405008a31b52d6de9025926a8c2895b98c8b1ee1a3bace376292a0d69dca22
+        # https://dl.k8s.io/v1.37.3/kubernetes-server-linux-s390x.tar.gz
+        s390x: sha256:d70355c4b878d2c5269df14117ea7f9d4709559138b5c99f529950f9ed5dfa27
+    node:
+      linux:
+        # https://dl.k8s.io/v1.37.3/kubernetes-node-linux-amd64.tar.gz
+        amd64: sha256:3f8a00b873ebf011157470a50fd864002b438f614a08bcee01a50e058498f9c5
+        # https://dl.k8s.io/v1.37.3/kubernetes-node-linux-arm64.tar.gz
+        arm64: sha256:4efe69ab969eaa98e723994bbbc4636b1da3629728c0d3a788d2cae16ae9ff65
+        # https://dl.k8s.io/v1.37.3/kubernetes-node-linux-ppc64le.tar.gz
+        ppc64le: sha256:53ef042f419cfb952f6069ed123c2c8b211f9b30d7d3948f6631a487994420e5
+        # https://dl.k8s.io/v1.37.3/kubernetes-node-linux-s390x.tar.gz
+        s390x: sha256:2e84be02fd57673b2089b9a3853136b69377523b6528af548fa1a3fe6cc0cbad
+      windows:
+        # https://dl.k8s.io/v1.37.3/kubernetes-node-windows-amd64.tar.gz
+        amd64: sha256:aac92b56b4c8c0fd01183b1300f83315930432838040ff2c609be261c874a5e8
