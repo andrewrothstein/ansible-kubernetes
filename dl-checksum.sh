@@ -1,6 +1,5 @@
 #!/usr/bin/env bash
 set -e
-DIR=~/Downloads
 MIRROR=https://dl.k8s.io
 
 dl()
@@ -12,13 +11,15 @@ dl()
 
     local -r suffix="${k8sdistro}-${os}-${arch}.tar.gz"
     local -r rfile="${MIRROR}/${ver}/kubernetes-${suffix}"
-    local -r lfile="$DIR/kubernetes-${ver}-${suffix}"
-    if [ ! -e $lfile ]; then
-        curl -sSLf -o $lfile $rfile
+    local sum
+    sum=$(curl -fsSL --proto '=https' --tlsv1.2 "${rfile}.sha256" | awk '{print $1}')
+    if ! printf '%s' "$sum" | grep -Eq '^[0-9a-f]{64}$'
+    then
+        echo "bad or missing checksum from ${rfile}.sha256: '$sum'" >&2
+        exit 1
     fi
-
-    printf "        # %s\n" $rfile
-    printf "        %s: sha256:%s\n" $arch $(sha256sum $lfile | awk '{print $1}')
+    printf "        # %s\n" "$rfile"
+    printf "        %s: sha256:%s\n" "$arch" "$sum"
 }
 
 dl_ver() {
@@ -67,8 +68,8 @@ dl_ver() {
     dl $ver node windows amd64
 }
 
-#dl_ver 1 34 6
-
-#dl_ver 1 35 3
-
-#dl_ver 1 36 0
+# usage: dl-checksum.sh v1.37.3 [v1.37.2 ...]
+for v in "${@:-v1.37.3}"; do
+    v=${v#v}
+    dl_ver "$(echo "$v" | cut -d. -f1)" "$(echo "$v" | cut -d. -f2)" "$(echo "$v" | cut -d. -f3)"
+done
